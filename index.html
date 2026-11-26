@@ -1,0 +1,2643 @@
+<!DOCTYPE html>
+<html lang="vi" data-theme="light">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Infographic Tương Tác: Cấu Trúc Đề Thi & Các Dạng Câu Hỏi HSK 3.0 Mới Nhất (2026–2027)</title>
+  <style>
+    :root {
+      --bg-body: #EEF2F6;
+      --bg-poster: #F8FAFC;
+      --bg-card: #FFFFFF;
+      --bg-subtle: #F1F5F9;
+      --bg-chip: #F8FAFC;
+      --border-color: #E2E8F0;
+      --border-strong: #CBD5E1;
+      --text-main: #0F172A;
+      --text-secondary: #334155;
+      --text-muted: #64748B;
+      --shadow-card: 0 4px 16px rgba(15, 23, 42, 0.04);
+      --shadow-hover: 0 10px 26px rgba(15, 23, 42, 0.09);
+
+      /* 5 Skills Semantic Palette */
+      --c-listen: #2563EB;
+      --bg-listen: #EFF6FF;
+      --bd-listen: #BFDBFE;
+
+      --c-read: #059669;
+      --bg-read: #ECFDF5;
+      --bd-read: #A7F3D0;
+
+      --c-write: #D97706;
+      --bg-write: #FFFBEB;
+      --bd-write: #FDE68A;
+
+      --c-speak: #7C3AED;
+      --bg-speak: #F5F3FF;
+      --bd-speak: #DDD6FE;
+
+      --c-trans: #E11D48;
+      --bg-trans: #FFF1F2;
+      --bd-trans: #FECDD3;
+
+      --brand-crimson: #DC2626;
+      --brand-gold: #F59E0B;
+    }
+
+    html[data-theme="dark"] {
+      --bg-body: #090D16;
+      --bg-poster: #0F172A;
+      --bg-card: #1E293B;
+      --bg-subtle: #162032;
+      --bg-chip: #0F172A;
+      --border-color: #334155;
+      --border-strong: #475569;
+      --text-main: #F8FAFC;
+      --text-secondary: #CBD5E1;
+      --text-muted: #94A3B8;
+      --shadow-card: 0 6px 20px rgba(0, 0, 0, 0.32);
+      --shadow-hover: 0 12px 28px rgba(0, 0, 0, 0.45);
+
+      --c-listen: #60A5FA;
+      --bg-listen: rgba(37, 99, 235, 0.16);
+      --bd-listen: rgba(96, 165, 250, 0.35);
+
+      --c-read: #34D399;
+      --bg-read: rgba(5, 150, 105, 0.16);
+      --bd-read: rgba(52, 211, 153, 0.35);
+
+      --c-write: #FBBF24;
+      --bg-write: rgba(217, 119, 6, 0.16);
+      --bd-write: rgba(251, 191, 36, 0.35);
+
+      --c-speak: #A78BFA;
+      --bg-speak: rgba(124, 58, 237, 0.16);
+      --bd-speak: rgba(167, 139, 250, 0.35);
+
+      --c-trans: #FB7185;
+      --bg-trans: rgba(225, 29, 72, 0.16);
+      --bd-trans: rgba(251, 113, 133, 0.35);
+    }
+
+    * { box-sizing: border-box; margin: 0; padding: 0; }
+    body {
+      font-family: "Segoe UI", -apple-system, BlinkMacSystemFont, Roboto, "PingFang SC", "Microsoft YaHei", "Helvetica Neue", Arial, sans-serif;
+      background: var(--bg-body);
+      color: var(--text-main);
+      line-height: 1.48;
+      -webkit-font-smoothing: antialiased;
+      transition: background 0.25s ease, color 0.25s ease;
+    }
+
+    .poster {
+      max-width: 1480px;
+      margin: 0 auto;
+      background: var(--bg-poster);
+      padding: 28px 36px 44px;
+      transition: background 0.25s ease;
+    }
+
+    /* TOP CONTROL BAR */
+    .top-utility {
+      display: flex;
+      justify-content: space-between;
+      align-items: center;
+      gap: 14px;
+      margin-bottom: 16px;
+      flex-wrap: wrap;
+    }
+    .utility-hint {
+      font-size: 12.5px;
+      color: var(--text-muted);
+      display: flex;
+      align-items: center;
+      gap: 8px;
+    }
+    .kbd-tag {
+      display: inline-block;
+      padding: 1px 7px;
+      border-radius: 5px;
+      font-size: 11px;
+      font-weight: 700;
+      background: var(--bg-card);
+      border: 1px solid var(--border-strong);
+      color: var(--text-secondary);
+    }
+    .utility-actions {
+      display: flex;
+      align-items: center;
+      gap: 8px;
+    }
+    .util-btn {
+      cursor: pointer;
+      border: 1px solid var(--border-strong);
+      background: var(--bg-card);
+      color: var(--text-main);
+      padding: 6px 13px;
+      border-radius: 999px;
+      font-size: 12.5px;
+      font-weight: 700;
+      display: inline-flex;
+      align-items: center;
+      gap: 6px;
+      transition: all 0.18s ease;
+    }
+    .util-btn:hover {
+      border-color: var(--brand-crimson);
+      transform: translateY(-1px);
+    }
+
+    /* HERO BANNER */
+    .hero {
+      background: linear-gradient(135deg, #0F172A 0%, #1E1B4B 52%, #450A0A 100%);
+      color: #FFFFFF;
+      border-radius: 24px;
+      padding: 30px 34px 26px;
+      position: relative;
+      overflow: hidden;
+      box-shadow: 0 16px 36px rgba(15, 23, 42, 0.2);
+    }
+    .hero::before {
+      content: "汉语";
+      position: absolute;
+      right: 26px;
+      top: -18px;
+      font-size: 150px;
+      font-weight: 900;
+      color: rgba(255, 255, 255, 0.035);
+      pointer-events: none;
+      letter-spacing: 0.04em;
+      user-select: none;
+    }
+    .hero::after {
+      content: "";
+      position: absolute;
+      right: -90px;
+      bottom: -90px;
+      width: 360px;
+      height: 360px;
+      background: radial-gradient(circle, rgba(245, 158, 11, 0.22) 0%, rgba(245, 158, 11, 0) 70%);
+      pointer-events: none;
+    }
+    .hero-top {
+      display: flex;
+      justify-content: space-between;
+      align-items: flex-start;
+      gap: 26px;
+      margin-bottom: 22px;
+      position: relative;
+      z-index: 1;
+    }
+    .badge-new {
+      display: inline-flex;
+      align-items: center;
+      gap: 8px;
+      background: rgba(245, 158, 11, 0.18);
+      border: 1px solid rgba(251, 191, 36, 0.48);
+      color: #FDE68A;
+      padding: 5px 14px;
+      border-radius: 999px;
+      font-size: 12px;
+      font-weight: 700;
+      letter-spacing: 0.05em;
+      text-transform: uppercase;
+      margin-bottom: 11px;
+    }
+    .badge-dot {
+      width: 8px;
+      height: 8px;
+      background: #FBBF24;
+      border-radius: 50%;
+      box-shadow: 0 0 8px #FBBF24;
+    }
+    .hero h1 {
+      font-size: 32px;
+      font-weight: 800;
+      letter-spacing: -0.02em;
+      line-height: 1.18;
+      margin-bottom: 9px;
+    }
+    .hero h1 span {
+      color: #FBBF24;
+    }
+    .hero-sub {
+      color: #CBD5E1;
+      font-size: 14px;
+      max-width: 830px;
+      line-height: 1.5;
+    }
+    .kpi-grid {
+      display: grid;
+      grid-template-columns: repeat(2, 192px);
+      gap: 10px;
+      flex-shrink: 0;
+    }
+    .kpi-box {
+      background: rgba(255, 255, 255, 0.08);
+      border: 1px solid rgba(255, 255, 255, 0.15);
+      border-radius: 14px;
+      padding: 11px 14px;
+      backdrop-filter: blur(6px);
+    }
+    .kpi-label {
+      font-size: 11px;
+      color: #CBD5E1;
+      text-transform: uppercase;
+      font-weight: 700;
+      letter-spacing: 0.04em;
+    }
+    .kpi-val {
+      font-size: 18.5px;
+      font-weight: 800;
+      color: #FFFFFF;
+      margin-top: 2px;
+    }
+    .kpi-sub {
+      font-size: 11px;
+      color: #FDE68A;
+      margin-top: 1px;
+    }
+
+    /* 4 REFORM PILLARS INSIDE HERO */
+    .updates-grid {
+      display: grid;
+      grid-template-columns: repeat(4, 1fr);
+      gap: 12px;
+      padding-top: 18px;
+      border-top: 1px solid rgba(255, 255, 255, 0.14);
+      position: relative;
+      z-index: 1;
+    }
+    .upd-card {
+      background: rgba(15, 23, 42, 0.56);
+      border: 1px solid rgba(255, 255, 255, 0.14);
+      border-radius: 14px;
+      padding: 12px 14px;
+    }
+    .upd-head {
+      display: flex;
+      justify-content: space-between;
+      align-items: center;
+      gap: 6px;
+      margin-bottom: 5px;
+    }
+    .upd-title {
+      font-size: 13px;
+      font-weight: 700;
+      color: #F8FAFC;
+    }
+    .upd-tag {
+      font-size: 10.5px;
+      font-weight: 700;
+      padding: 2px 7px;
+      border-radius: 6px;
+      white-space: nowrap;
+    }
+    .tag-gold { background: rgba(251, 191, 36, 0.22); color: #FDE68A; }
+    .tag-purple { background: rgba(167, 139, 250, 0.25); color: #DDD6FE; }
+    .tag-emerald { background: rgba(52, 211, 153, 0.22); color: #6EE7B7; }
+    .tag-rose { background: rgba(251, 113, 133, 0.24); color: #FECDD3; }
+    .upd-desc {
+      font-size: 12px;
+      color: #CBD5E1;
+      line-height: 1.42;
+    }
+
+    /* INTERACTIVE LEVEL SELECTOR DOCK ("TAM ĐẲNG CỬU CẤP") */
+    .selector-dock {
+      margin-top: 20px;
+      background: var(--bg-card);
+      border: 1px solid var(--border-color);
+      border-radius: 20px;
+      padding: 16px 20px;
+      box-shadow: var(--shadow-card);
+      position: sticky;
+      top: 10px;
+      z-index: 30;
+    }
+    .dock-header {
+      display: flex;
+      justify-content: space-between;
+      align-items: center;
+      margin-bottom: 12px;
+      flex-wrap: wrap;
+      gap: 8px;
+    }
+    .dock-title {
+      font-size: 13px;
+      font-weight: 800;
+      text-transform: uppercase;
+      letter-spacing: 0.04em;
+      color: var(--text-main);
+      display: flex;
+      align-items: center;
+      gap: 8px;
+    }
+    .stage-legend {
+      display: flex;
+      gap: 12px;
+      font-size: 12px;
+      color: var(--text-muted);
+      font-weight: 600;
+    }
+    .legend-dot {
+      display: inline-block;
+      width: 9px;
+      height: 9px;
+      border-radius: 50%;
+      margin-right: 4px;
+    }
+    .level-tabs {
+      display: grid;
+      grid-template-columns: repeat(7, 1fr);
+      gap: 9px;
+    }
+    .lvl-btn {
+      cursor: pointer;
+      background: var(--bg-subtle);
+      border: 1.5px solid var(--border-color);
+      border-radius: 13px;
+      padding: 10px 10px 9px;
+      text-align: left;
+      transition: all 0.18s ease;
+      position: relative;
+      color: var(--text-main);
+    }
+    .lvl-btn:hover {
+      border-color: var(--border-strong);
+      transform: translateY(-2px);
+      box-shadow: var(--shadow-card);
+    }
+    .lvl-btn.active {
+      background: linear-gradient(135deg, #0F172A 0%, #1E293B 100%);
+      color: #FFFFFF;
+      border-color: #F59E0B;
+      box-shadow: 0 8px 20px rgba(15, 23, 42, 0.22);
+      transform: translateY(-2px);
+    }
+    html[data-theme="dark"] .lvl-btn.active {
+      background: linear-gradient(135deg, #B91C1C 0%, #7F1D1D 100%);
+      border-color: #FBBF24;
+    }
+    .lvl-stage-pill {
+      display: inline-block;
+      font-size: 10px;
+      font-weight: 800;
+      text-transform: uppercase;
+      padding: 1.5px 6px;
+      border-radius: 5px;
+      margin-bottom: 4px;
+      letter-spacing: 0.03em;
+    }
+    .st-elem { background: rgba(16, 185, 129, 0.16); color: #059669; }
+    .st-inter { background: rgba(37, 99, 235, 0.16); color: #2563EB; }
+    .st-adv { background: rgba(225, 29, 72, 0.16); color: #E11D48; }
+    .lvl-btn.active .st-elem { background: rgba(52, 211, 153, 0.25); color: #6EE7B7; }
+    .lvl-btn.active .st-inter { background: rgba(96, 165, 250, 0.25); color: #93C5FD; }
+    .lvl-btn.active .st-adv { background: rgba(251, 113, 133, 0.28); color: #FDA4AF; }
+
+    .lvl-name {
+      display: flex;
+      justify-content: space-between;
+      align-items: baseline;
+      font-size: 15.5px;
+      font-weight: 800;
+    }
+    .lvl-cefr {
+      font-size: 11px;
+      font-weight: 700;
+      opacity: 0.75;
+    }
+    .lvl-meta-mini {
+      font-size: 11.5px;
+      color: var(--text-muted);
+      margin-top: 2px;
+      white-space: nowrap;
+      overflow: hidden;
+      text-overflow: ellipsis;
+    }
+    .lvl-btn.active .lvl-meta-mini {
+      color: #CBD5E1;
+    }
+
+    /* SELECTED LEVEL SUMMARY BANNER + TIMELINE */
+    .level-overview-card {
+      margin-top: 18px;
+      background: var(--bg-card);
+      border: 1px solid var(--border-color);
+      border-radius: 22px;
+      padding: 20px 24px;
+      box-shadow: var(--shadow-card);
+    }
+    .lo-top {
+      display: flex;
+      justify-content: space-between;
+      align-items: flex-start;
+      gap: 20px;
+      padding-bottom: 16px;
+      border-bottom: 1px solid var(--border-color);
+      flex-wrap: wrap;
+    }
+    .lo-title-group h2 {
+      font-size: 22px;
+      font-weight: 800;
+      color: var(--text-main);
+      display: flex;
+      align-items: center;
+      gap: 10px;
+      flex-wrap: wrap;
+    }
+    .lo-cn-badge {
+      font-size: 13px;
+      font-weight: 700;
+      padding: 3px 10px;
+      border-radius: 8px;
+      background: var(--bg-subtle);
+      border: 1px solid var(--border-strong);
+      color: var(--text-secondary);
+    }
+    .lo-desc {
+      font-size: 13.5px;
+      color: var(--text-secondary);
+      margin-top: 5px;
+      max-width: 760px;
+    }
+
+    .lo-metrics {
+      display: grid;
+      grid-template-columns: repeat(5, minmax(112px, 1fr));
+      gap: 9px;
+      flex: 1;
+      min-width: 560px;
+    }
+    .metric-pill {
+      background: var(--bg-subtle);
+      border: 1px solid var(--border-color);
+      border-radius: 12px;
+      padding: 9px 12px;
+    }
+    .mp-label {
+      font-size: 11px;
+      font-weight: 700;
+      text-transform: uppercase;
+      color: var(--text-muted);
+      letter-spacing: 0.03em;
+    }
+    .mp-val {
+      font-size: 16.5px;
+      font-weight: 800;
+      color: var(--text-main);
+      margin-top: 2px;
+    }
+    .mp-delta {
+      font-size: 11px;
+      color: var(--c-read);
+      font-weight: 600;
+      margin-top: 1px;
+    }
+
+    /* TIMELINE PROPORTIONAL BAR */
+    .timeline-wrap {
+      padding-top: 15px;
+    }
+    .timeline-header {
+      display: flex;
+      justify-content: space-between;
+      align-items: center;
+      margin-bottom: 10px;
+      flex-wrap: wrap;
+      gap: 8px;
+    }
+    .timeline-header h3 {
+      font-size: 13px;
+      font-weight: 800;
+      text-transform: uppercase;
+      letter-spacing: 0.04em;
+      color: var(--text-secondary);
+    }
+    .timeline-header span {
+      font-size: 12.5px;
+      color: var(--text-muted);
+      font-weight: 600;
+    }
+    .prop-bar {
+      display: flex;
+      height: 15px;
+      border-radius: 999px;
+      overflow: hidden;
+      gap: 3px;
+      margin-bottom: 13px;
+      background: var(--bg-subtle);
+    }
+    .pb-seg {
+      height: 100%;
+      transition: width 0.35s cubic-bezier(0.4, 0, 0.2, 1);
+      position: relative;
+    }
+    .flow-steps {
+      display: grid;
+      grid-template-columns: repeat(auto-fit, minmax(210px, 1fr));
+      gap: 11px;
+    }
+    .flow-item {
+      display: flex;
+      align-items: center;
+      gap: 11px;
+      padding: 10px 12px;
+      border-radius: 12px;
+      background: var(--bg-subtle);
+      border: 1px solid var(--border-color);
+      cursor: pointer;
+      transition: all 0.16s ease;
+    }
+    .flow-item:hover {
+      border-color: var(--border-strong);
+      transform: translateY(-1px);
+    }
+    .flow-num {
+      width: 34px;
+      height: 34px;
+      border-radius: 9px;
+      display: flex;
+      align-items: center;
+      justify-content: center;
+      color: #FFF;
+      font-weight: 800;
+      font-size: 13.5px;
+      flex-shrink: 0;
+    }
+    .flow-info strong {
+      display: block;
+      font-size: 13px;
+      color: var(--text-main);
+    }
+    .flow-info span {
+      font-size: 11.8px;
+      color: var(--text-muted);
+    }
+
+    /* DYNAMIC SKILL CARDS GRID */
+    .skills-grid {
+      margin-top: 20px;
+      display: grid;
+      grid-template-columns: repeat(2, 1fr);
+      gap: 20px;
+    }
+    .skill-card {
+      background: var(--bg-card);
+      border: 1px solid var(--border-color);
+      border-radius: 22px;
+      overflow: hidden;
+      display: flex;
+      flex-direction: column;
+      box-shadow: var(--shadow-card);
+      transition: transform 0.2s ease, box-shadow 0.2s ease;
+    }
+    .skill-card.span-full {
+      grid-column: 1 / -1;
+    }
+    .skill-head {
+      padding: 17px 22px 14px;
+      border-bottom: 1px solid var(--border-color);
+    }
+    .sh-listen { background: linear-gradient(180deg, var(--bg-listen) 0%, var(--bg-card) 100%); border-top: 5px solid var(--c-listen); }
+    .sh-read   { background: linear-gradient(180deg, var(--bg-read) 0%, var(--bg-card) 100%);   border-top: 5px solid var(--c-read); }
+    .sh-write  { background: linear-gradient(180deg, var(--bg-write) 0%, var(--bg-card) 100%);  border-top: 5px solid var(--c-write); }
+    .sh-speak  { background: linear-gradient(180deg, var(--bg-speak) 0%, var(--bg-card) 100%);  border-top: 5px solid var(--c-speak); }
+    .sh-trans  { background: linear-gradient(180deg, var(--bg-trans) 0%, var(--bg-card) 100%);  border-top: 5px solid var(--c-trans); }
+
+    .sh-top {
+      display: flex;
+      justify-content: space-between;
+      align-items: center;
+      gap: 10px;
+      margin-bottom: 10px;
+      flex-wrap: wrap;
+    }
+    .sh-title-wrap {
+      display: flex;
+      align-items: center;
+      gap: 10px;
+    }
+    .sh-icon {
+      width: 35px;
+      height: 35px;
+      border-radius: 10px;
+      display: flex;
+      align-items: center;
+      justify-content: center;
+      color: #FFFFFF;
+      font-weight: 800;
+      font-size: 14.5px;
+      flex-shrink: 0;
+    }
+    .bg-s-listen { background: #2563EB; }
+    .bg-s-read   { background: #059669; }
+    .bg-s-write  { background: #D97706; }
+    .bg-s-speak  { background: #7C3AED; }
+    .bg-s-trans  { background: #E11D48; }
+
+    .sh-title {
+      font-size: 18.5px;
+      font-weight: 800;
+      letter-spacing: -0.01em;
+      color: var(--text-main);
+    }
+    .sh-badge {
+      font-size: 11.5px;
+      font-weight: 700;
+      padding: 4px 11px;
+      border-radius: 999px;
+      background: var(--bg-card);
+      border: 1px solid var(--border-strong);
+      color: var(--text-main);
+    }
+    .sh-meta {
+      display: flex;
+      flex-wrap: wrap;
+      gap: 7px;
+    }
+    .meta-chip {
+      font-size: 12px;
+      font-weight: 600;
+      padding: 3px 10px;
+      border-radius: 7px;
+      background: var(--bg-chip);
+      border: 1px solid var(--border-color);
+      color: var(--text-secondary);
+    }
+
+    .skill-body {
+      padding: 17px 22px 20px;
+      display: flex;
+      flex-direction: column;
+      gap: 14px;
+      flex: 1;
+    }
+    .sec-label {
+      font-size: 11.5px;
+      font-weight: 800;
+      text-transform: uppercase;
+      letter-spacing: 0.05em;
+      color: var(--text-muted);
+      margin-bottom: 8px;
+      display: flex;
+      justify-content: space-between;
+      align-items: center;
+    }
+
+    .q-list {
+      display: grid;
+      grid-template-columns: 1fr;
+      gap: 8px;
+    }
+    .skill-card.span-full .q-list {
+      grid-template-columns: repeat(2, 1fr);
+    }
+    .q-row {
+      display: flex;
+      align-items: flex-start;
+      justify-content: space-between;
+      gap: 10px;
+      background: var(--bg-subtle);
+      border: 1px solid var(--border-color);
+      border-radius: 11px;
+      padding: 9px 12px;
+      transition: border-color 0.15s ease;
+    }
+    .q-row:hover {
+      border-color: var(--border-strong);
+    }
+    .q-main {
+      font-size: 12.8px;
+      color: var(--text-secondary);
+    }
+    .q-main strong {
+      font-weight: 700;
+      color: var(--text-main);
+      display: inline-block;
+      margin-right: 5px;
+    }
+    .q-cn-term {
+      font-size: 11.5px;
+      font-weight: 700;
+      color: var(--text-muted);
+      background: var(--bg-card);
+      border: 1px solid var(--border-color);
+      padding: 0.5px 6px;
+      border-radius: 5px;
+      display: inline-block;
+    }
+    .q-new-flag {
+      font-size: 10.5px;
+      font-weight: 800;
+      color: #B45309;
+      background: #FEF3C7;
+      border: 1px solid #FDE68A;
+      padding: 0.5px 6px;
+      border-radius: 5px;
+      margin-left: 4px;
+      display: inline-block;
+    }
+    html[data-theme="dark"] .q-new-flag {
+      background: rgba(245, 158, 11, 0.22);
+      color: #FDE68A;
+      border-color: rgba(251, 191, 36, 0.4);
+    }
+    .q-main p {
+      font-size: 12px;
+      color: var(--text-secondary);
+      margin-top: 3px;
+      line-height: 1.42;
+    }
+    .q-pill {
+      font-size: 11px;
+      font-weight: 700;
+      padding: 3px 8px;
+      border-radius: 6px;
+      background: var(--bg-card);
+      border: 1px solid var(--border-color);
+      color: var(--text-secondary);
+      white-space: nowrap;
+      flex-shrink: 0;
+    }
+
+    .crit-footer {
+      margin-top: auto;
+      padding-top: 11px;
+      border-top: 1px dashed var(--border-color);
+      display: grid;
+      grid-template-columns: repeat(2, 1fr);
+      gap: 8px;
+    }
+    .crit-item {
+      font-size: 11.8px;
+      background: var(--bg-subtle);
+      border-radius: 8px;
+      padding: 7px 10px;
+      color: var(--text-secondary);
+    }
+    .crit-item strong {
+      color: var(--text-main);
+    }
+
+    /* INTERACTIVE MINI SAMPLE QUIZ & SCORE SIMULATOR ROW */
+    .interactive-lab {
+      margin-top: 22px;
+      display: grid;
+      grid-template-columns: 1.08fr 0.92fr;
+      gap: 20px;
+    }
+    .lab-card {
+      background: var(--bg-card);
+      border: 1px solid var(--border-color);
+      border-radius: 22px;
+      padding: 20px 22px;
+      box-shadow: var(--shadow-card);
+      display: flex;
+      flex-direction: column;
+    }
+    .lab-head {
+      display: flex;
+      justify-content: space-between;
+      align-items: center;
+      gap: 10px;
+      margin-bottom: 12px;
+      flex-wrap: wrap;
+    }
+    .lab-head h3 {
+      font-size: 15px;
+      font-weight: 800;
+      text-transform: uppercase;
+      letter-spacing: 0.03em;
+      color: var(--text-main);
+    }
+    .quiz-prompt-box {
+      background: var(--bg-subtle);
+      border: 1px solid var(--border-color);
+      border-radius: 14px;
+      padding: 14px 16px;
+      margin-bottom: 12px;
+    }
+    .quiz-type-tag {
+      display: inline-block;
+      font-size: 11px;
+      font-weight: 800;
+      padding: 2px 8px;
+      border-radius: 6px;
+      background: var(--bg-listen);
+      color: var(--c-listen);
+      border: 1px solid var(--bd-listen);
+      margin-bottom: 6px;
+    }
+    .quiz-cn {
+      font-size: 16.5px;
+      font-weight: 700;
+      color: var(--text-main);
+      line-height: 1.5;
+    }
+    .quiz-py {
+      font-size: 12.5px;
+      color: var(--text-muted);
+      margin-top: 3px;
+    }
+    .quiz-q {
+      font-size: 13.5px;
+      font-weight: 700;
+      color: var(--text-secondary);
+      margin-top: 8px;
+      padding-top: 8px;
+      border-top: 1px dashed var(--border-color);
+    }
+    .quiz-options {
+      display: grid;
+      grid-template-columns: repeat(2, 1fr);
+      gap: 9px;
+    }
+    .quiz-opt {
+      cursor: pointer;
+      background: var(--bg-card);
+      border: 1.5px solid var(--border-strong);
+      border-radius: 11px;
+      padding: 10px 12px;
+      font-size: 13px;
+      font-weight: 600;
+      color: var(--text-main);
+      text-align: left;
+      transition: all 0.16s ease;
+    }
+    .quiz-opt:hover {
+      border-color: var(--c-listen);
+      background: var(--bg-subtle);
+    }
+    .quiz-opt.correct {
+      background: var(--bg-read);
+      border-color: var(--c-read);
+      color: var(--text-main);
+    }
+    .quiz-opt.wrong {
+      background: var(--bg-trans);
+      border-color: var(--c-trans);
+      color: var(--text-main);
+    }
+    .quiz-feedback {
+      margin-top: 11px;
+      padding: 10px 13px;
+      border-radius: 11px;
+      font-size: 12.5px;
+      display: none;
+      line-height: 1.45;
+    }
+    .quiz-feedback.show {
+      display: block;
+    }
+    .qf-ok {
+      background: var(--bg-read);
+      border: 1px solid var(--bd-read);
+      color: var(--text-main);
+    }
+    .qf-err {
+      background: var(--bg-trans);
+      border: 1px solid var(--bd-trans);
+      color: var(--text-main);
+    }
+
+    /* SCORE SIMULATOR */
+    .sim-sliders {
+      display: flex;
+      flex-direction: column;
+      gap: 10px;
+      margin-bottom: 14px;
+    }
+    .sim-row {
+      background: var(--bg-subtle);
+      border: 1px solid var(--border-color);
+      border-radius: 11px;
+      padding: 8px 12px;
+    }
+    .sim-row-top {
+      display: flex;
+      justify-content: space-between;
+      font-size: 12.5px;
+      font-weight: 700;
+      margin-bottom: 4px;
+    }
+    .sim-row input[type="range"] {
+      width: 100%;
+      cursor: pointer;
+      accent-color: #2563EB;
+    }
+    .sim-result-box {
+      margin-top: auto;
+      border-radius: 14px;
+      padding: 13px 15px;
+      border: 1.5px solid var(--border-strong);
+      background: var(--bg-subtle);
+      display: flex;
+      justify-content: space-between;
+      align-items: center;
+      gap: 12px;
+      flex-wrap: wrap;
+    }
+    .sim-score-big {
+      font-size: 22px;
+      font-weight: 800;
+      color: var(--text-main);
+    }
+    .sim-status-pill {
+      padding: 5px 12px;
+      border-radius: 999px;
+      font-size: 12px;
+      font-weight: 800;
+    }
+    .st-pass { background: var(--bg-read); color: var(--c-read); border: 1px solid var(--bd-read); }
+    .st-fail { background: var(--bg-trans); color: var(--c-trans); border: 1px solid var(--bd-trans); }
+
+    /* CROSS-LEVEL QUESTION TYPE EXPLORER & MASTER 9-LEVEL MATRIX */
+    .matrix-section {
+      margin-top: 22px;
+      background: var(--bg-card);
+      border: 1px solid var(--border-color);
+      border-radius: 22px;
+      padding: 20px 24px;
+      box-shadow: var(--shadow-card);
+    }
+    .matrix-toolbar {
+      display: flex;
+      justify-content: space-between;
+      align-items: center;
+      gap: 12px;
+      margin-bottom: 14px;
+      flex-wrap: wrap;
+    }
+    .matrix-toolbar h3 {
+      font-size: 15px;
+      font-weight: 800;
+      text-transform: uppercase;
+      letter-spacing: 0.03em;
+      color: var(--text-main);
+    }
+    .tab-switch-group {
+      display: flex;
+      gap: 6px;
+      flex-wrap: wrap;
+    }
+    .filter-chip {
+      cursor: pointer;
+      border: 1px solid var(--border-strong);
+      background: var(--bg-subtle);
+      color: var(--text-secondary);
+      padding: 5px 12px;
+      border-radius: 999px;
+      font-size: 12px;
+      font-weight: 700;
+      transition: all 0.15s ease;
+    }
+    .filter-chip:hover {
+      border-color: var(--text-main);
+    }
+    .filter-chip.active {
+      background: #0F172A;
+      color: #FFFFFF;
+      border-color: #0F172A;
+    }
+    html[data-theme="dark"] .filter-chip.active {
+      background: #F59E0B;
+      color: #0F172A;
+      border-color: #F59E0B;
+    }
+
+    /* MASTER COMPARISON TABLE */
+    .table-scroll {
+      overflow-x: auto;
+    }
+    table.cmp-table {
+      width: 100%;
+      border-collapse: collapse;
+      font-size: 12.3px;
+    }
+    table.cmp-table th {
+      background: var(--bg-subtle);
+      color: var(--text-secondary);
+      font-weight: 800;
+      text-align: left;
+      padding: 10px 11px;
+      border-bottom: 2px solid var(--border-strong);
+      white-space: nowrap;
+    }
+    table.cmp-table td {
+      padding: 9.5px 11px;
+      border-bottom: 1px solid var(--border-color);
+      color: var(--text-secondary);
+      vertical-align: middle;
+    }
+    table.cmp-table tbody tr {
+      cursor: pointer;
+      transition: background 0.14s ease;
+    }
+    table.cmp-table tbody tr:hover {
+      background: var(--bg-subtle);
+    }
+    table.cmp-table tbody tr.row-selected {
+      background: var(--bg-listen);
+    }
+    .vocab-bar-wrap {
+      display: flex;
+      align-items: center;
+      gap: 8px;
+      min-width: 165px;
+    }
+    .vocab-bar-bg {
+      flex: 1;
+      height: 8px;
+      background: var(--border-color);
+      border-radius: 999px;
+      overflow: hidden;
+      position: relative;
+    }
+    .vocab-bar-fill {
+      height: 100%;
+      border-radius: 999px;
+      background: linear-gradient(90deg, #2563EB, #E11D48);
+    }
+
+    /* QUESTION TYPE TAXONOMY CARDS */
+    .qtype-catalog {
+      display: grid;
+      grid-template-columns: repeat(3, 1fr);
+      gap: 11px;
+    }
+    .qt-card {
+      background: var(--bg-subtle);
+      border: 1px solid var(--border-color);
+      border-radius: 13px;
+      padding: 11px 13px;
+      display: flex;
+      flex-direction: column;
+      gap: 5px;
+    }
+    .qt-card-top {
+      display: flex;
+      justify-content: space-between;
+      align-items: center;
+      gap: 8px;
+    }
+    .qt-skill-dot {
+      font-size: 10.5px;
+      font-weight: 800;
+      padding: 2px 7px;
+      border-radius: 5px;
+    }
+    .qt-levels {
+      display: flex;
+      flex-wrap: wrap;
+      gap: 4px;
+      margin-top: 3px;
+    }
+    .qt-lvl-chip {
+      cursor: pointer;
+      font-size: 10.5px;
+      font-weight: 700;
+      padding: 1.5px 6px;
+      border-radius: 5px;
+      background: var(--bg-card);
+      border: 1px solid var(--border-strong);
+      color: var(--text-main);
+    }
+    .qt-lvl-chip:hover {
+      border-color: var(--c-listen);
+      color: var(--c-listen);
+    }
+
+    /* BOTTOM STRATEGY & EXAM REGISTRATION RULES */
+    .bottom-grid {
+      margin-top: 22px;
+      display: grid;
+      grid-template-columns: 1fr 1fr;
+      gap: 20px;
+    }
+    .panel-card {
+      background: var(--bg-card);
+      border: 1px solid var(--border-color);
+      border-radius: 20px;
+      padding: 18px 22px;
+      box-shadow: var(--shadow-card);
+    }
+    .panel-card h3 {
+      font-size: 14.5px;
+      font-weight: 800;
+      text-transform: uppercase;
+      letter-spacing: 0.03em;
+      margin-bottom: 12px;
+      color: var(--text-main);
+    }
+
+    .footer {
+      margin-top: 22px;
+      display: flex;
+      justify-content: space-between;
+      align-items: center;
+      font-size: 12px;
+      color: var(--text-muted);
+      padding: 0 6px;
+      flex-wrap: wrap;
+      gap: 8px;
+    }
+
+    @media (max-width: 1220px) {
+      .poster { padding: 20px; }
+      .hero-top { flex-direction: column; }
+      .kpi-grid { grid-template-columns: repeat(4, 1fr); width: 100%; }
+      .updates-grid { grid-template-columns: repeat(2, 1fr); }
+      .level-tabs { grid-template-columns: repeat(4, 1fr); }
+      .skills-grid, .interactive-lab, .bottom-grid { grid-template-columns: 1fr; }
+      .qtype-catalog { grid-template-columns: repeat(2, 1fr); }
+      .lo-metrics { min-width: 100%; grid-template-columns: repeat(3, 1fr); }
+    }
+    @media (max-width: 720px) {
+      .kpi-grid, .updates-grid, .level-tabs, .qtype-catalog, .quiz-options, .crit-footer {
+        grid-template-columns: 1fr;
+      }
+      .skill-card.span-full .q-list { grid-template-columns: 1fr; }
+    }
+    @media print {
+      .selector-dock { position: static; }
+      .top-utility { display: none; }
+      body, .poster { background: #FFFFFF; padding: 0; }
+    }
+  </style>
+</head>
+<body>
+  <div class="poster">
+
+    <!-- TOP INTERACTIVE BAR -->
+    <div class="top-utility">
+      <div class="utility-hint">
+        <span>💡 <strong>Infographic Tương Tác:</strong> Nhấn chọn từng cấp <strong>HSK 1 → HSK 7–9</strong> bên dưới hoặc dùng phím</span>
+        <span class="kbd-tag">←</span>
+        <span class="kbd-tag">→</span>
+        <span>để khám phá chi tiết đề thi & làm thử câu hỏi mẫu.</span>
+      </div>
+      <div class="utility-actions">
+        <button class="util-btn" id="themeToggleBtn" type="button">🌙 Giao diện Tối</button>
+        <button class="util-btn" onclick="window.print()" type="button">🖨️ In / Lưu PDF</button>
+      </div>
+    </div>
+
+    <!-- HERO BANNER -->
+    <header class="hero">
+      <div class="hero-top">
+        <div>
+          <div class="badge-new">
+            <span class="badge-dot"></span>
+            CHUẨN MỚI NHẤT 2026 – 2027 • CLEC & HÁN KHẢO QUỐC TẾ (CTI • CHINESETEST.CN)
+          </div>
+          <h1>CẤU TRÚC ĐỀ THI & CÁC DẠNG CÂU HỎI <span>HSK 3.0 TOÀN DIỆN</span></h1>
+          <p class="hero-sub">
+            Hệ thống đánh giá năng lực Hán ngữ quốc tế thế hệ mới theo khung <strong>“Tam Đẳng – Cửu Cấp” (三等九级)</strong>: chính thức tổ chức thi toàn cầu đối với <strong>HSK 1–6 từ ngày 13/12/2026</strong> (áp dụng chuẩn hóa xuyên suốt 2027) cùng bài thi cao cấp <strong>HSK 7–9</strong> tích hợp trọn vẹn 5 kỹ năng <em>Nghe – Nói – Đọc – Viết – Dịch</em>.
+          </p>
+        </div>
+        <div class="kpi-grid">
+          <div class="kpi-box">
+            <div class="kpi-label">Hệ thống phân bậc</div>
+            <div class="kpi-val">3 Đẳng • 9 Cấp</div>
+            <div class="kpi-sub">Sơ (1–3) • Trung (4–6) • Cao (7–9)</div>
+          </div>
+          <div class="kpi-box">
+            <div class="kpi-label">Tổng từ vựng tích lũy</div>
+            <div class="kpi-val">300 → 11.092</div>
+            <div class="kpi-sub">Tăng gấp 2.2 lần so với HSK 2.0</div>
+          </div>
+          <div class="kpi-box">
+            <div class="kpi-label">Kỹ năng đánh giá</div>
+            <div class="kpi-val">5 Kỹ năng</div>
+            <div class="kpi-sub">Nghe • Đọc • Viết • Nói • Dịch</div>
+          </div>
+          <div class="kpi-box">
+            <div class="kpi-label">Trả điểm & Hiệu lực</div>
+            <div class="kpi-val">15–30 Ngày</div>
+            <div class="kpi-sub">Máy ~15 ngày • Giấy ~30 ngày</div>
+          </div>
+        </div>
+      </div>
+
+      <div class="updates-grid">
+        <div class="upd-card">
+          <div class="upd-head">
+            <span class="upd-title">🏛️ Lộ trình áp dụng 2026–2027</span>
+            <span class="upd-tag tag-gold">Từ 13/12/2026</span>
+          </div>
+          <p class="upd-desc">
+            Sau 2 đợt thí điểm toàn cầu (01/2026 & 09/2026), <strong>HSK 1–6 bản 3.0</strong> chính thức thi toàn cầu từ <strong>13/12/2026</strong>, vận hành song song hình thức <strong>Thi máy (机网考)</strong> và <strong>Thi giấy</strong>.
+          </p>
+        </div>
+        <div class="upd-card">
+          <div class="upd-head">
+            <span class="upd-title">🎙️ Gộp cứng Khẩu ngữ (HSK 3–6)</span>
+            <span class="upd-tag tag-purple">Bắt buộc đồng thời</span>
+          </div>
+          <p class="upd-desc">
+            Từ <strong>HSK 3 đến HSK 6</strong>, thí sinh <strong>bắt buộc đăng ký & thi đồng thời</strong> cả Bút thí + Khẩu ngữ phân theo đúng từng cấp (HSK 3/4/5/6 口语), không còn tách lẻ tùy chọn như cũ.
+          </p>
+        </div>
+        <div class="upd-card">
+          <div class="upd-head">
+            <span class="upd-title">✍️ Tách chuẩn Đọc & Viết Hán tự</span>
+            <span class="upd-tag tag-emerald">Viết từ HSK 2</span>
+          </div>
+          <p class="upd-desc">
+            Tách rõ danh mục <strong>Chữ nhận biết (认读字)</strong> và <strong>Chữ viết tay (书写字)</strong>. Đưa phần Viết vào ngay từ <strong>HSK 2</strong>; thêm viết đoạn ở HSK 4 và cải tổ hoàn toàn luận HSK 5–6.
+          </p>
+        </div>
+        <div class="upd-card">
+          <div class="upd-head">
+            <span class="upd-title">🌐 Thêm Kỹ năng Dịch (HSK 7–9)</span>
+            <span class="upd-tag tag-rose">Hỗ trợ Tiếng Việt</span>
+          </div>
+          <p class="upd-desc">
+            Đề <strong>HSK 7–9 (“Nhất quyển tam cấp”)</strong> kiểm tra cả <strong>Biên dịch viết & Phiên dịch nói</strong> sang tiếng Trung, cho phép chọn đề nguồn bằng <strong>Tiếng Việt</strong>, Anh, Nhật, Hàn, Thái.
+          </p>
+        </div>
+      </div>
+    </header>
+
+    <!-- STICKY INTERACTIVE LEVEL SELECTOR -->
+    <nav class="selector-dock" aria-label="Chọn cấp độ HSK 3.0">
+      <div class="dock-header">
+        <div class="dock-title">
+          <span>🎯 CHỌN CẤP ĐỘ ĐỂ XEM CẤU TRÚC ĐỀ THI & CÁC DẠNG CÂU HỎI CHI TIẾT</span>
+        </div>
+        <div class="stage-legend">
+          <span><i class="legend-dot" style="background:#10B981;"></i>Sơ cấp (初等 1–3)</span>
+          <span><i class="legend-dot" style="background:#2563EB;"></i>Trung cấp (中等 4–6)</span>
+          <span><i class="legend-dot" style="background:#E11D48;"></i>Cao cấp (高等 7–9)</span>
+        </div>
+      </div>
+      <div class="level-tabs" id="levelTabs"></div>
+    </nav>
+
+    <!-- DYNAMIC LEVEL OVERVIEW + TIMELINE BAR -->
+    <section class="level-overview-card" id="levelOverviewSection">
+      <div class="lo-top">
+        <div class="lo-title-group">
+          <h2 id="loTitle"></h2>
+          <p class="lo-desc" id="loDesc"></p>
+        </div>
+        <div class="lo-metrics" id="loMetrics"></div>
+      </div>
+
+      <div class="timeline-wrap">
+        <div class="timeline-header">
+          <h3 id="timelineHeading">Thứ tự làm bài & Phân bổ thời lượng</h3>
+          <span id="timelineNote"></span>
+        </div>
+        <div class="prop-bar" id="propBar"></div>
+        <div class="flow-steps" id="flowSteps"></div>
+      </div>
+    </section>
+
+    <!-- DYNAMIC SKILL CARDS (LISTENING / READING / WRITING / SPEAKING / TRANSLATION) -->
+    <main class="skills-grid" id="skillsGrid"></main>
+
+    <!-- INTERACTIVE LAB: SAMPLE QUESTION TRY-IT + SCORE CALCULATOR -->
+    <section class="interactive-lab">
+      <!-- Sample Question Mini Simulator -->
+      <div class="lab-card">
+        <div class="lab-head">
+          <h3 id="quizHeaderTitle">🧪 Làm thử câu hỏi mẫu chuẩn HSK 3.0</h3>
+          <div class="tab-switch-group" id="quizSampleTabs"></div>
+        </div>
+        <div class="quiz-prompt-box">
+          <span class="quiz-type-tag" id="quizTypeTag"></span>
+          <div class="quiz-cn" id="quizCn"></div>
+          <div class="quiz-py" id="quizPy"></div>
+          <div class="quiz-q" id="quizQuestion"></div>
+        </div>
+        <div class="quiz-options" id="quizOptions"></div>
+        <div class="quiz-feedback" id="quizFeedback"></div>
+      </div>
+
+      <!-- Interactive Score & Passing Simulator -->
+      <div class="lab-card">
+        <div class="lab-head">
+          <h3 id="simTitle">🧮 Mô phỏng Cách Tính Điểm & Điều Kiện Đạt</h3>
+          <span class="q-pill" id="simScaleBadge"></span>
+        </div>
+        <p style="font-size:12.5px; color:var(--text-muted); margin-bottom:11px;" id="simRuleDesc"></p>
+        <div class="sim-sliders" id="simSliders"></div>
+        <div class="sim-result-box">
+          <div>
+            <div style="font-size:11.5px; color:var(--text-muted); font-weight:700; text-transform:uppercase;">Tổng kết mô phỏng</div>
+            <div class="sim-score-big" id="simTotalReadout"></div>
+          </div>
+          <span class="sim-status-pill st-pass" id="simStatusBadge"></span>
+        </div>
+      </div>
+    </section>
+
+    <!-- CROSS-LEVEL MASTER MATRIX & QUESTION TYPE TAXONOMY -->
+    <section class="matrix-section">
+      <div class="matrix-toolbar">
+        <h3>📊 Ma Trận Đối Chiếu Toàn Bộ 9 Cấp Độ & Bản Đồ Các Dạng Câu Hỏi HSK 3.0</h3>
+        <div class="tab-switch-group">
+          <button class="filter-chip active" id="viewMatrixBtn" type="button">Bảng tổng hợp 9 Cấp độ (HSK 2.0 vs 3.0)</button>
+          <button class="filter-chip" id="viewTaxonomyBtn" type="button">Từ điển 20 Dạng câu hỏi xuyên cấp</button>
+        </div>
+      </div>
+
+      <!-- View 1: 9-Level Comparison Table -->
+      <div id="matrixTableView" class="table-scroll">
+        <table class="cmp-table">
+          <thead>
+            <tr>
+              <th>Cấp độ (Đẳng)</th>
+              <th>Từ vựng tích lũy (So với 2.0)</th>
+              <th>Hán tự Đọc / Viết tay</th>
+              <th>Ngữ pháp</th>
+              <th>Cấu trúc Bút thí (Số câu • Thời gian)</th>
+              <th>Khẩu ngữ / Dịch thuật đi kèm</th>
+              <th>Thang điểm & Mức đạt</th>
+            </tr>
+          </thead>
+          <tbody id="masterTableBody"></tbody>
+        </table>
+      </div>
+
+      <!-- View 2: Cross-level Question Type Explorer -->
+      <div id="taxonomyView" style="display:none;">
+        <div style="display:flex; gap:7px; flex-wrap:wrap; margin-bottom:13px;" id="skillFilterBar">
+          <button class="filter-chip active" data-sfilter="all" type="button">Tất cả kỹ năng (20)</button>
+          <button class="filter-chip" data-sfilter="listen" type="button">🎧 Nghe (4)</button>
+          <button class="filter-chip" data-sfilter="read" type="button">📖 Đọc (5)</button>
+          <button class="filter-chip" data-sfilter="write" type="button">✍️ Viết (5)</button>
+          <button class="filter-chip" data-sfilter="speak" type="button">🎙️ Nói (4)</button>
+          <button class="filter-chip" data-sfilter="trans" type="button">🌐 Dịch thuật (2)</button>
+          <button class="filter-chip" data-sfilter="new3" type="button">✨ Điểm mới HSK 3.0</button>
+        </div>
+        <div class="qtype-catalog" id="qtypeCatalog"></div>
+      </div>
+    </section>
+
+    <!-- BOTTOM STRATEGY & PRACTICAL REGISTRATION GUIDE -->
+    <section class="bottom-grid">
+      <div class="panel-card">
+        <h3>⚡ Chiến thuật cốt lõi chinh phục đề thi HSK 3.0 (2026 – 2027)</h3>
+        <table class="cmp-table">
+          <thead>
+            <tr>
+              <th style="width:125px;">Kỹ năng</th>
+              <th>Thay đổi trọng tâm ở HSK 3.0</th>
+              <th>Chiến lược tối ưu điểm số</th>
+            </tr>
+          </thead>
+          <tbody>
+            <tr>
+              <td><strong style="color:var(--c-listen);">01. Nghe (听力)</strong></td>
+              <td>Từ HSK 4 trở lên chỉ phát <strong>1 lần duy nhất</strong>; tăng mạnh hội thoại thực tế, phỏng vấn & bản tin.</td>
+              <td>Đọc lướt 4 đáp án trước khi băng chạy để đoán câu hỏi; chú ý từ chuyển ý (<em>不过, 其实, 反而</em>) ở lượt lời thứ 2.</td>
+            </tr>
+            <tr>
+              <td><strong style="color:var(--c-read);">02. Đọc (阅读)</strong></td>
+              <td>Bỏ Pinyin từ HSK 3; thêm dạng <strong>Điền câu hoàn chỉnh đoạn</strong> từ HSK 4 và <strong>Trả lời ngắn</strong> ở HSK 7–9.</td>
+              <td>Nắm chắc cặp liên từ & đại từ chỉ thị (<em>这/那/该/其</em>) để giải nhanh bài điền câu và sắp xếp đoạn văn.</td>
+            </tr>
+            <tr>
+              <td><strong style="color:var(--c-write);">03. Viết (书写/写作)</strong></td>
+              <td>Viết chữ ngay từ <strong>HSK 2</strong>; HSK 4 thêm đoạn ≥80 chữ; HSK 6 bỏ tóm tắt truyện, thay bằng <strong>Văn công vụ + Nghị luận</strong>.</td>
+              <td>Luyện viết tay đúng thứ tự nét theo danh mục <em>书写字</em> từng cấp (tránh viết chữ giản thể sai quy chuẩn hoặc chữ Hán-Nhật).</td>
+            </tr>
+            <tr>
+              <td><strong style="color:var(--c-speak);">04. Nói & Dịch</strong></td>
+              <td>HSK 3–6 bắt buộc thi kèm Nói theo cấp; HSK 7–9 tích hợp Biên dịch & Thị dịch (có đề nguồn <strong>Tiếng Việt</strong>).</td>
+              <td>Luyện phản xạ ghi chú nhanh (note-taking) bằng ký hiệu cho phần <em>Nghe thuật lại (听后复述)</em> và chuỗi tranh liên hoàn.</td>
+            </tr>
+          </tbody>
+        </table>
+      </div>
+
+      <div class="panel-card">
+        <h3>📌 Quy chuẩn hình thức thi & Lưu ý đăng ký tại Việt Nam (2026 – 2027)</h3>
+        <table class="cmp-table">
+          <thead>
+            <tr>
+              <th>Tiêu chí</th>
+              <th>Thi trên máy tính (机网考 - iBT)</th>
+              <th>Thi trên giấy truyền thống (纸笔考)</th>
+            </tr>
+          </thead>
+          <tbody>
+            <tr>
+              <td><strong>Phạm vi áp dụng</strong></td>
+              <td>Đầy đủ <strong>HSK 1–6</strong> và <strong>bắt buộc 100% với HSK 7–9</strong> + toàn bộ bài thi Khẩu ngữ.</td>
+              <td>Áp dụng cho <strong>HSK 1–6</strong> (phần Bút thí) tại các điểm thi được cấp phép tổ chức thi giấy.</td>
+            </tr>
+            <tr>
+              <td><strong>Thao tác phần Viết</strong></td>
+              <td>Gõ Pinyin chọn Hán tự trên phần mềm thi (yêu cầu nhận diện đúng chữ đồng âm & quy chuẩn viết tay ở cấp thấp).</td>
+              <td>Viết tay trực tiếp bằng bút lên phiếu trả lời (kiểm tra nghiêm ngặt nét chữ theo chuẩn <em>书写字表</em>).</td>
+            </tr>
+            <tr>
+              <td><strong>Thời gian trả điểm</strong></td>
+              <td>Khoảng <strong>15 ngày</strong> sau ngày thi trên <code>chinesetest.cn</code>.</td>
+              <td>Khoảng <strong>30 ngày</strong> sau ngày thi trên <code>chinesetest.cn</code>.</td>
+            </tr>
+            <tr>
+              <td><strong>Đăng ký Khẩu ngữ</strong></td>
+              <td colspan="2"><strong>HSK 1 & 2:</strong> Không bắt buộc thi Nói &nbsp;|&nbsp; <strong>HSK 3, 4, 5, 6:</strong> Hệ thống tự động gộp đăng ký đồng thời Bút thí + Khẩu ngữ cùng cấp.</td>
+            </tr>
+          </tbody>
+        </table>
+      </div>
+    </section>
+
+    <footer class="footer">
+      <span>Tổng hợp theo Đề cương & Đề mẫu HSK 3.0 chính thức • Bộ Giáo dục Trung Quốc (CLEC) & Hán Khảo Quốc Tế (CTI)</span>
+      <span>Phiên bản Infographic HSK 3.0 Tương Tác • Cập nhật 2026 – 2027</span>
+    </footer>
+
+  </div>
+
+  <script>
+    const SKILL_META = {
+      listen: { code: "01", name: "NGHE (听力)", color: "#2563EB", headClass: "sh-listen", iconClass: "bg-s-listen", pillClass: "var(--bg-listen)", textCol: "var(--c-listen)" },
+      read:   { code: "02", name: "ĐỌC (阅读)",  color: "#059669", headClass: "sh-read",   iconClass: "bg-s-read",   pillClass: "var(--bg-read)",   textCol: "var(--c-read)" },
+      write:  { code: "03", name: "VIẾT (书写 / 写作)", color: "#D97706", headClass: "sh-write",  iconClass: "bg-s-write",  pillClass: "var(--bg-write)",  textCol: "var(--c-write)" },
+      speak:  { code: "04", name: "NÓI (口语)",  color: "#7C3AED", headClass: "sh-speak",  iconClass: "bg-s-speak",  pillClass: "var(--bg-speak)",  textCol: "var(--c-speak)" },
+      trans:  { code: "05", name: "DỊCH THUẬT (翻译)", color: "#E11D48", headClass: "sh-trans",  iconClass: "bg-s-trans",  pillClass: "var(--bg-trans)",  textCol: "var(--c-trans)" }
+    };
+
+    const HSK_DATA = [
+      {
+        id: "hsk1",
+        tabLabel: "HSK 1",
+        stage: "Sơ cấp 1",
+        stageClass: "st-elem",
+        cnTitle: "初等一级",
+        cefr: "~A1",
+        miniInfo: "40 câu • ~40 phút",
+        fullTitle: "HSK CẤP 1 (初等一级) — GIAI ĐOẠN SƠ CẤP",
+        summary: "Đánh giá năng lực giao tiếp tiếng Trung sinh tồn cơ bản nhất. Đề thi có hỗ trợ phiên âm Pinyin xuyên suốt, chỉ kiểm tra 2 kỹ năng Nghe & Đọc (chưa yêu cầu viết chữ Hán hay thi kèm Khẩu ngữ).",
+        vocab: 300,
+        vocabOld: "150 từ ở 2.0 (+100%)",
+        charsRead: 246,
+        charsWrite: 0,
+        grammar: 70,
+        totalQ: "40 câu",
+        totalTime: "~40 phút",
+        oralPolicy: "Không bắt buộc Nói",
+        timelineNote: "Nghe (~15' + 3' tô phiếu) → Đọc (~17') • Phát băng 2 lần • Đạt từ 120/200 điểm",
+        scoring: {
+          mode: "standard",
+          passTotal: 120,
+          maxTotal: 200,
+          ruleText: "HSK 1 gồm 2 phần Nghe (100đ) và Đọc (100đ). Tổng tối đa 200 điểm, thí sinh đạt từ 120 điểm trở lên (60%) được công nhận Đạt.",
+          sliders: [
+            { key: "Nghe (听力)", max: 100, val: 72 },
+            { key: "Đọc (阅读)", max: 100, val: 68 }
+          ]
+        },
+        flow: [
+          { skill: "listen", mins: 18, label: "NGHE (听力)", sub: "~15 phút + 3' điền phiếu • 20 câu / 4 Phần" },
+          { skill: "read",   mins: 17, label: "ĐỌC (阅读)",  sub: "~17 phút • 20 câu / 4 Phần (Có Pinyin)" }
+        ],
+        skills: [
+          {
+            type: "listen",
+            badge: "4 Phần • 20 Câu hỏi",
+            chips: ["⏱ ~15 phút (+3' tô phiếu)", "🔁 Nghe 2 lần", "🔤 Đáp án có Pinyin"],
+            parts: [
+              { title: "Phần 1 (Câu 1–5): Nghe từ/câu – Phán đoán tranh Đúng/Sai", cn: "听词句判断对错", pill: "5 câu", isNew: false, desc: "Nghe 1 cụm từ hoặc câu đơn ngắn, đối chiếu bức tranh minh họa để chọn Đúng (✓) hoặc Sai (✕)." },
+              { title: "Phần 2 (Câu 6–10): Nghe câu đơn – Chọn tranh đúng (A/B/C)", cn: "听句子选图片", pill: "5 câu", isNew: false, desc: "Nghe câu mô tả hành động, đồ vật, thời gian hoặc địa điểm và chọn 1 trong 3 bức tranh khớp nội dung." },
+              { title: "Phần 3 (Câu 11–15): Nghe hội thoại ngắn – Ghép tranh (A–F)", cn: "听短对话选图片", pill: "5 câu", isNew: false, desc: "Nghe đoạn đối thoại 2 lượt lời ngắn giữa nam và nữ, nối với bức tranh tình huống tương ứng trong 6 tranh." },
+              { title: "Phần 4 (Câu 16–20): Nghe phát ngôn/câu hỏi – Chọn đáp án (A/B/C)", cn: "听话语选答案", pill: "5 câu", isNew: true, desc: "Nghe 1 câu thông báo ngắn kèm câu hỏi (Ai, Ở đâu, Khi nào, Cái gì) và chọn phương án đúng trong 3 lựa chọn." }
+            ],
+            tips: [
+              ["Trọng tâm từ vựng:", "Số đếm, giờ giấc, ngày tháng, gia đình, ăn uống, mua sắm cơ bản (300 từ)."],
+              ["Mẹo ăn điểm:", "Quan sát kỹ hành động & số lượng trên tranh trước khi băng đọc lần 1."]
+            ]
+          },
+          {
+            type: "read",
+            badge: "4 Phần • 20 Câu hỏi",
+            chips: ["⏱ ~17 phút", "📖 Hán tự kèm Pinyin", "🎯 Trắc nghiệm 100%"],
+            parts: [
+              { title: "Phần 1 (Câu 21–25): Xem từ/câu – Phán đoán tranh Đúng/Sai", cn: "看图文判断正误", pill: "5 câu", isNew: false, desc: "Xem 1 bức tranh kèm từ vựng hoặc câu ngắn (có Pinyin), xác định nội dung chữ có khớp với hình hay không." },
+              { title: "Phần 2 (Câu 26–30): Đọc câu đơn – Ghép tranh minh họa (A–F)", cn: "看句子选图片", pill: "5 câu", isNew: false, desc: "Đọc 5 câu miêu tả sinh hoạt thường ngày và nối chính xác với bức tranh tương ứng trong 6 hình cho sẵn." },
+              { title: "Phần 3 (Câu 31–35): Ghép cặp Câu hỏi – Câu trả lời (A–F)", cn: "五问五答匹配", pill: "5 câu", isNew: false, desc: "Nối 5 câu hỏi giao tiếp cơ bản (你叫什么?, 多少钱?, 在哪儿?...) với 5 câu phản hồi tự nhiên nhất." },
+              { title: "Phần 4 (Câu 36–40): Chọn từ điền vào chỗ trống (A–F)", cn: "选词填空", pill: "5 câu", isNew: false, desc: "Chọn danh từ, động từ, đại từ nghi vấn hoặc lượng từ cơ bản từ hộp từ điền vào chỗ khuyết trong câu." }
+            ],
+            tips: [
+              ["So với HSK 2.0:", "Lượng từ vựng tăng gấp đôi (150 → 300 từ), câu hỏi dài và tự nhiên hơn."],
+              ["Lưu ý:", "Dù chưa bắt buộc viết tay, cần nhận diện mặt chữ của 246 Hán tự nền tảng."]
+            ]
+          }
+        ],
+        samples: [
+          {
+            tag: "HSK 1 • Đọc Phần 4 (选词填空)",
+            cn: "妈妈去商店买了一（ ___ ）新衣服。",
+            py: "Māma qù shāngdiàn mǎile yí ( ___ ) xīn yīfu.",
+            q: "Chọn lượng từ chính xác điền vào chỗ trống:",
+            opts: ["A. 本 (běn)", "B. 件 (jiàn)", "C. 张 (zhāng)", "D. 个 (gè)"],
+            ans: 1,
+            explain: "Lượng từ chuẩn đi với trang phục/áo (衣服 - yīfu) là 「件」(jiàn). 「本」dùng cho sách, 「张」dùng cho bàn/giấy/vé."
+          },
+          {
+            tag: "HSK 1 • Nghe Phần 4 (听话语选答案)",
+            cn: "【Audio】今天星期三，明天我去北京看朋友。",
+            py: "Jīntiān xīngqīsān, míngtiān wǒ qù Běijīng kàn péngyou.",
+            q: "Câu hỏi: 他星期几去北京？ (Anh ấy đi Bắc Kinh vào thứ mấy?)",
+            opts: ["A. 星期二 (Thứ Ba)", "B. 星期三 (Thứ Tư)", "C. 星期四 (Thứ Năm)", "D. 星期五 (Thứ Sáu)"],
+            ans: 2,
+            explain: "Hôm nay là Thứ Tư (星期三), ngày mai (明天) anh ấy đi Bắc Kinh → đáp án đúng là Thứ Năm (星期四)."
+          }
+        ]
+      },
+
+      {
+        id: "hsk2",
+        tabLabel: "HSK 2",
+        stage: "Sơ cấp 2",
+        stageClass: "st-elem",
+        cnTitle: "初等二级",
+        cefr: "~A2",
+        miniInfo: "60 câu • ~60 phút (+Viết)",
+        fullTitle: "HSK CẤP 2 (初等二级) — BẮT ĐẦU CÓ PHẦN VIẾT CƠ BẢN",
+        summary: "Bước ngoặt lớn của HSK 3.0 ở bậc Sơ cấp: lần đầu tiên bổ sung Phần Viết (10 câu) kiểm tra 100 chữ Hán viết cơ bản và trật tự câu đơn bên cạnh Nghe & Đọc.",
+        vocab: 500,
+        vocabOld: "300 từ ở 2.0 (+67%)",
+        charsRead: 371,
+        charsWrite: 100,
+        grammar: 148,
+        totalQ: "60 câu",
+        totalTime: "~60 phút",
+        oralPolicy: "Không bắt buộc Nói",
+        timelineNote: "Nghe (~20') → Đọc (~22') → Viết cơ bản (~12') + ~6' thủ tục • Phát băng 2 lần",
+        scoring: {
+          mode: "standard",
+          passTotal: 180,
+          maxTotal: 300,
+          ruleText: "HSK 2 bản 3.0 gồm 3 phần Nghe – Đọc – Viết (mỗi phần 100 điểm, tổng 300 điểm). Đạt từ 180/300 điểm (60%) được công nhận Đạt.",
+          sliders: [
+            { key: "Nghe (听力)", max: 100, val: 68 },
+            { key: "Đọc (阅读)", max: 100, val: 66 },
+            { key: "Viết (书写)", max: 100, val: 62 }
+          ]
+        },
+        flow: [
+          { skill: "listen", mins: 20, label: "NGHE (听力)", sub: "~20 phút • 25 câu / 3–4 Phần" },
+          { skill: "read",   mins: 22, label: "ĐỌC (阅读)",  sub: "~22 phút • 25 câu / 4 Phần" },
+          { skill: "write",  mins: 12, label: "VIẾT (书写) [MỚI]", sub: "~12 phút • 10 câu (Hán tự & Xếp câu)" }
+        ],
+        skills: [
+          {
+            type: "listen",
+            badge: "3 Phần • 25 Câu hỏi",
+            chips: ["⏱ ~20 phút", "🔁 Nghe 2 lần", "🎧 Tình huống sinh hoạt"],
+            parts: [
+              { title: "Phần 1 (10 câu): Nghe câu – Phán đoán tranh Đúng/Sai", cn: "听句子判断对错", pill: "10 câu", isNew: false, desc: "Nghe câu có chứa giới từ, bổ ngữ đơn giản hoặc mốc thời gian và xác định tranh minh họa Đúng hay Sai." },
+              { title: "Phần 2 (10 câu): Nghe đối thoại ngắn – Chọn tranh tương ứng", cn: "听对话选图片", pill: "10 câu", isNew: false, desc: "Nghe hội thoại 2 người về thời tiết, phương tiện, sức khỏe, mua sắm rồi ghép với bức tranh đúng." },
+              { title: "Phần 3 (5 câu): Nghe hội thoại & câu hỏi – Chọn đáp án A/B/C", cn: "听对话选答案", pill: "5 câu", isNew: false, desc: "Nghe đoạn trao đổi 2–4 lượt lời và câu hỏi cuối băng, chú ý phân biệt thông tin của nhân vật nam và nữ." }
+            ],
+            tips: [
+              ["Cạm bẫy phổ biến:", "Câu có từ phủ định hoặc thay đổi kế hoạch (以前…现在…, 还没…)."],
+              ["Tốc độ đọc:", "Rõ ràng, chậm vừa phải, mỗi câu phát lại 2 lần."]
+            ]
+          },
+          {
+            type: "read",
+            badge: "4 Phần • 25 Câu hỏi",
+            chips: ["⏱ ~22 phút", "📖 Giảm phụ thuộc Pinyin", "🔗 Liên kết câu"],
+            parts: [
+              { title: "Phần 1 (5 câu): Đọc câu – Ghép hình minh họa (A–F)", cn: "图文匹配", pill: "5 câu", isNew: false, desc: "Đọc câu mô tả trạng thái/hành động và nối với hình ảnh khớp nội dung." },
+              { title: "Phần 2 (5 câu): Chọn từ vựng điền vào chỗ trống", cn: "选词填空", pill: "5 câu", isNew: false, desc: "Điền trợ từ động thái (了, 过, 着), phó từ mức độ/tần suất (非常, 已经, 正在) hoặc lượng từ vào câu." },
+              { title: "Phần 3 (10 câu): Ghép câu phản hồi / Phán đoán Đúng–Sai", cn: "句子配对 / 阅读判断", pill: "10 câu", isNew: false, desc: "Nối hai vế tạo thành đoạn hội thoại logic hoặc đọc 1–2 câu thông tin rồi xét mệnh đề kết luận Đúng/Sai." },
+              { title: "Phần 4 (5 câu): Đọc đoạn văn ngắn – Trắc nghiệm A/B/C", cn: "短文阅读理解", pill: "5 câu", isNew: true, desc: "Đọc mẩu tin nhắn, lịch trình ngắn (30–50 chữ) và chọn phương án trả lời đúng cho câu hỏi chi tiết." }
+            ],
+            tips: [
+              ["Ngữ pháp trọng tâm:", "Câu so sánh đơn giản với 比, trợ từ 了/过, động từ năng nguyện (要, 可以, 会)."],
+              ["Chiến thuật:", "Học nhận mặt chữ 371 Hán tự thay vì chỉ đọc dòng Pinyin."]
+            ]
+          },
+          {
+            type: "write",
+            spanFull: true,
+            badge: "2 Phần • 10 Câu hỏi (Mới ở HSK 3.0)",
+            chips: ["⏱ ~12 phút", "✍️ Chuẩn 100 chữ Hán viết tay", "🧩 Cấu tạo chữ & Trật tự câu"],
+            parts: [
+              { title: "Phần 1 (5 câu): Viết Hán tự theo Pinyin / Điền bộ phận cấu tạo chữ", cn: "看拼音写汉字 / 部件组字", pill: "5 câu", isNew: true, desc: "Cho câu có từ khuyết kèm Pinyin (hoặc khuyết bộ thủ/thành phần chữ), thí sinh viết đúng Hán tự thuộc danh mục 100 chữ viết bắt buộc của HSK 2." },
+              { title: "Phần 2 (5 câu): Sắp xếp các từ cho sẵn thành câu hoàn chỉnh", cn: "连词成句", pill: "5 câu", isNew: true, desc: "Sắp xếp 4–6 từ/cụm từ bị xáo trộn thành câu đúng quy tắc ngữ pháp tiếng Trung: [Chủ ngữ] + [Thời gian] + [Ở đâu] + [Động từ + Tân ngữ]." }
+            ],
+            tips: [
+              ["Điểm khác biệt lớn nhất so với 2.0:", "HSK 2 bản cũ hoàn toàn không có phần Viết; bản 3.0 kiểm tra viết ngay từ cấp 2."],
+              ["Lỗi cần tránh:", "Quên dấu chấm câu (。/?) cuối câu hoặc đặt trạng ngữ thời gian/địa điểm ra cuối câu như tiếng Việt."]
+            ]
+          }
+        ],
+        samples: [
+          {
+            tag: "HSK 2 • Viết Phần 2 (连词成句 - Mới 3.0)",
+            cn: "Từ cho sẵn:  [ 已经 / 来 / 我 / 三年 / 这里 / 了 ]",
+            py: "yǐjīng / lái / wǒ / sān nián / zhèlǐ / le",
+            q: "Chọn câu sắp xếp đúng trật tự ngữ pháp tiếng Trung:",
+            opts: [
+              "A. 我来这里已经三年了。",
+              "B. 我已经三年来这里了。",
+              "C. 来这里我已经了三年。",
+              "D. 我来已经这里三年了。"
+            ],
+            ans: 0,
+            explain: "Cấu trúc chuẩn biểu thị khoảng thời gian kéo dài: Chủ ngữ (我) + Động từ + Tân ngữ nơi chốn (来这里) + 已经 + Bổ ngữ thời lượng (三年) + 了."
+          },
+          {
+            tag: "HSK 2 • Viết Phần 1 (看拼音写汉字 - Mới 3.0)",
+            cn: "请进，请坐，请喝（ chá ）！",
+            py: "Qǐng jìn, qǐng zuò, qǐng hē ( chá )!",
+            q: "Chữ Hán đúng cần viết vào vị trí ( chá ) là:",
+            opts: ["A. 菜 (cài)", "B. 茶 (chá)", "C. 草 (cǎo)", "D. 查 (chá)"],
+            ans: 1,
+            explain: "「喝茶」(hē chá = uống trà) dùng chữ 「茶」(bộ Thảo 艹 phía trên, chữ Nhân 人 và Mộc 木 phía dưới), nằm trong 100 chữ viết tay của HSK 2."
+          }
+        ]
+      },
+
+      {
+        id: "hsk3",
+        tabLabel: "HSK 3",
+        stage: "Sơ cấp 3",
+        stageClass: "st-elem",
+        cnTitle: "初等三级",
+        cefr: "~B1",
+        miniInfo: "70 câu + Nói 15'",
+        fullTitle: "HSK CẤP 3 (初等三级) — HOÀN TẤT SƠ CẤP & BẮT BUỘC KÈM KHẨU NGỮ",
+        summary: "Đỉnh của giai đoạn Sơ cấp với 1.000 từ vựng (tương đương gần HSK 4 bản cũ). Đề 100% Hán tự không còn Pinyin và bắt đầu quy định bắt buộc đăng ký thi đồng thời cả Bút thí + Khẩu ngữ HSK 3.",
+        vocab: 1000,
+        vocabOld: "600 từ ở 2.0 (+67%)",
+        charsRead: 655,
+        charsWrite: 250,
+        grammar: 244,
+        totalQ: "70 câu + 15 câu Nói",
+        totalTime: "~83' + ~15' Nói",
+        oralPolicy: "Bắt buộc kèm HSK 3 口语",
+        timelineNote: "Bút thí (~83': Nghe 23' → Đọc 30' → Viết 20' + thủ tục) + Bài thi Nói riêng (~15' • 15 câu)",
+        scoring: {
+          mode: "bundled",
+          passWritten: 180,
+          maxWritten: 300,
+          passOral: 60,
+          maxOral: 100,
+          ruleText: "Từ HSK 3 trở lên thi đồng thời Bút thí (300đ, đạt ≥180đ) VÀ Khẩu ngữ HSK 3 (100đ, đạt ≥60đ). Phiếu điểm hiển thị đầy đủ cả 4 kỹ năng.",
+          sliders: [
+            { key: "Nghe (听力)", max: 100, val: 68, group: "w" },
+            { key: "Đọc (阅读)", max: 100, val: 64, group: "w" },
+            { key: "Viết (书写)", max: 100, val: 60, group: "w" },
+            { key: "Khẩu ngữ HSK 3 (口语)", max: 100, val: 68, group: "o" }
+          ]
+        },
+        flow: [
+          { skill: "listen", mins: 23, label: "NGHE (听力)", sub: "~23 phút • 30 câu / 3 Phần" },
+          { skill: "read",   mins: 30, label: "ĐỌC (阅读)",  sub: "30 phút • 30 câu / 3 Phần (Không Pinyin)" },
+          { skill: "write",  mins: 20, label: "VIẾT (书写)", sub: "20 phút • 10 câu / 2 Phần" },
+          { skill: "speak",  mins: 15, label: "NÓI HSK 3 (口语)", sub: "~15 phút (6' chuẩn bị) • 15 câu" }
+        ],
+        skills: [
+          {
+            type: "listen",
+            badge: "3 Phần • 30 Câu hỏi",
+            chips: ["⏱ ~23 phút", "🎧 Hội thoại ngắn & dài", "📋 Tinh gọn từ 40 xuống 30 câu"],
+            parts: [
+              { title: "Phần 1 (Câu 1–10): Nghe đối thoại – Chọn tranh tình huống", cn: "听对话选图片", pill: "10 câu", isNew: false, desc: "Nghe hội thoại 2 lượt lời về học tập, công sở, du lịch, khám bệnh và nối đúng bức tranh minh họa." },
+              { title: "Phần 2 (Câu 11–20): Nghe hội thoại ngắn – Trắc nghiệm A/B/C", cn: "听短对话选答案", pill: "10 câu", isNew: false, desc: "Nghe đối thoại 2 người kèm câu hỏi, xác định hành động sắp làm, địa điểm, nguyên nhân hoặc mối quan hệ." },
+              { title: "Phần 3 (Câu 21–30): Nghe hội thoại dài / Đoạn ngắn – Chọn A/B/C", cn: "听长对话/短文选答案", pill: "10 câu", isNew: true, desc: "Đối thoại 4–5 lượt lời hoặc độc thoại ngắn thông báo/kể chuyện, đòi hỏi ghi nhớ chuỗi thông tin." }
+            ],
+            tips: [
+              ["Điểm mới 3.0:", "Tăng tỷ trọng hội thoại dài gần giống HSK 4 cũ do vốn từ nâng lên 1.000 từ."],
+              ["Bẫy hay gặp:", "Thời gian tương đối (上个月, 下星期, 刚才) và sự thay đổi ý định của người nói."]
+            ]
+          },
+          {
+            type: "read",
+            badge: "3 Phần • 30 Câu hỏi",
+            chips: ["⏱ 30 phút", "🚫 Hoàn toàn không Pinyin", "📖 Đoạn văn 60–120 chữ"],
+            parts: [
+              { title: "Phần 1 (Câu 31–40): Ghép nối câu liên kết ngữ cảnh", cn: "句子衔接匹配", pill: "10 câu", isNew: false, desc: "Nối câu ở nửa trên với câu phản hồi/hệ quả hợp logic nhất ở nửa dưới dựa trên cặp quan hệ từ." },
+              { title: "Phần 2 (Câu 41–50): Chọn từ điền vào chỗ trống", cn: "选词填空", pill: "10 câu", isNew: false, desc: "Chọn động từ, tính từ, phó từ, bổ ngữ hoặc liên từ (虽然…但是, 不但…而且) điền vào câu đơn & hội thoại." },
+              { title: "Phần 3 (Câu 51–60): Đọc hiểu đoạn văn ngắn – Chọn A/B/C", cn: "短文阅读理解", pill: "10 câu", isNew: false, desc: "Đọc đoạn thông báo, email, nhật ký hoặc mẩu chuyện 60–120 chữ và trả lời câu hỏi ý chính / chi tiết." }
+            ],
+            tips: [
+              ["Quản lý thời gian:", "Trung bình 1 phút/câu; giải nhanh Phần 1 & 2 trong 14 phút để dành 16 phút cho Phần 3."],
+              ["Từ khóa:", "Gạch chân liên từ chuyển ý (不过, 其实, 所以) để bắt trúng câu chủ đề."]
+            ]
+          },
+          {
+            type: "write",
+            badge: "2 Phần • 10 Câu hỏi",
+            chips: ["⏱ 20 phút", "✍️ 250 Hán tự viết tay", "🧱 Câu chữ 把 / 被 / 比"],
+            parts: [
+              { title: "Phần 1 (Câu 61–65): Sắp xếp từ thành câu đúng ngữ pháp", cn: "连词成句", pill: "5 câu", isNew: false, desc: "Sắp xếp 5–7 từ/cụm từ thành câu hoàn chỉnh; trọng tâm kiểm tra câu chữ 把, câu bị động 被, câu kiêm ngữ và bổ ngữ xu hướng phức." },
+              { title: "Phần 2 (Câu 66–70): Nhìn Pinyin điền chữ Hán vào chỗ trống", cn: "看拼音写汉字", pill: "5 câu", isNew: false, desc: "Đọc câu hoàn chỉnh có 1 ô trống kèm Pinyin, viết chính xác Hán tự phù hợp ngữ cảnh (kiểm tra 250 chữ viết HSK 3)." }
+            ],
+            tips: [
+              ["Công thức câu chữ 把:", "Chủ ngữ + 把 + Tân ngữ xác định + Động từ + Thành phần khác (了/着/Bổ ngữ)."],
+              ["Chữ đồng âm:", "Đọc kỹ cả câu để không viết nhầm chữ cùng âm (VD: 再 zài vs 在 zài, 戴 dài vs 带 dài)."]
+            ]
+          },
+          {
+            type: "speak",
+            badge: "3 Phần • 15 Câu hỏi (Bắt buộc)",
+            chips: ["⏱ ~15 phút (gồm 6' chuẩn bị)", "🎙️ Thi thu âm trên máy", "🎯 Đạt từ 60/100 điểm"],
+            parts: [
+              { title: "Phần 1 (Câu 1–8): Nghe và nhắc lại nguyên văn câu", cn: "听后重复", pill: "8 câu", isNew: true, desc: "Nghe 1 câu nói ngắn (không hiển thị chữ trên màn hình) và lặp lại rõ ràng, chuẩn thanh điệu trong ~10 giây/câu." },
+              { title: "Phần 2 (Câu 9–13): Nhìn tranh đơn nói câu mô tả", cn: "看图说话", pill: "5 câu", isNew: true, desc: "Xem 1 bức tranh sinh hoạt/hành động và nói 1–2 câu mô tả đúng tình huống trong ~15 giây/câu." },
+              { title: "Phần 3 (Câu 14–15): Trả lời câu hỏi giao tiếp đời sống", cn: "回答问题", pill: "2 câu", isNew: false, desc: "Trả lời miệng 2 câu hỏi mở về bản thân, sở thích, việc học, du lịch (~1.5 phút trả lời/câu, nên nói 4–6 câu mạch lạc)." }
+            ],
+            tips: [
+              ["Khác với HSKK Sơ cấp cũ:", "Đề Khẩu ngữ HSK 3 mới tinh gọn còn 15 câu, thêm phần Nhìn tranh nói ngay từ cấp 3!"],
+              ["Mẹo Phần 1:", "Nếu quên 1 từ giữa câu, giữ bình tĩnh đọc trọn ngữ điệu các từ đầu & cuối thay vì im lặng."]
+            ]
+          }
+        ],
+        samples: [
+          {
+            tag: "HSK 3 • Viết Phần 1 (连词成句 - Câu chữ 把)",
+            cn: "Từ cho sẵn:  [ 请 / 放在 / 把 / 护照 / 桌子 / 上 ]",
+            py: "qǐng / fàng zài / bǎ / hùzhào / zhuōzi / shàng",
+            q: "Chọn trật tự câu chữ 把 chính xác:",
+            opts: [
+              "A. 请把护照放在桌子上。",
+              "B. 请放在桌子上把护照。",
+              "C. 把桌子请放在护照上。",
+              "D. 请把放在桌子上护照。"
+            ],
+            ans: 0,
+            explain: "Mẫu câu chữ 把 chỉ sự dịch chuyển vị trí: 请 + 把 + Tân ngữ (护照 - hộ chiếu) + Động từ +在 + Địa điểm (放在桌子上)."
+          }
+        ]
+      },
+
+      {
+        id: "hsk4",
+        tabLabel: "HSK 4",
+        stage: "Trung cấp 1",
+        stageClass: "st-inter",
+        cnTitle: "中等四级",
+        cefr: "~B2",
+        miniInfo: "70 câu + Nói 20'",
+        fullTitle: "HSK CẤP 4 (中等四级) — MỞ ĐẦU TRUNG CẤP & THÊM VIẾT ĐOẠN VĂN",
+        summary: " Chuẩn đầu vào phổ biến của bậc Đại học tại Trung Quốc. Với 2.000 từ vựng (gần bằng HSK 5 cũ), HSK 4 bản 3.0 bổ sung dạng Điền câu hoàn thiện đoạn ở phần Đọc và Viết đoạn văn ngắn ≥80 chữ ở phần Viết.",
+        vocab: 2000,
+        vocabOld: "1.200 từ ở 2.0 (+67%)",
+        charsRead: 1096,
+        charsWrite: 400,
+        grammar: 339,
+        totalQ: "70 câu + 5 câu Nói",
+        totalTime: "~85' + ~20' Nói",
+        oralPolicy: "Bắt buộc kèm HSK 4 口语",
+        timelineNote: "Bút thí (~85': Nghe 20' → Đọc 30' → Viết 25' + thủ tục) + Khẩu ngữ HSK 4 (~20' • 5 câu) • Nghe 1 lần",
+        scoring: {
+          mode: "bundled",
+          passWritten: 180,
+          maxWritten: 300,
+          passOral: 60,
+          maxOral: 100,
+          ruleText: "Thi gộp bắt buộc Bút thí HSK 4 (300đ, đạt ≥180đ) VÀ Khẩu ngữ HSK 4 (100đ, đạt ≥60đ). Là mốc chuẩn xét tuyển Đại học/Học bổng phổ biến.",
+          sliders: [
+            { key: "Nghe (听力)", max: 100, val: 65, group: "w" },
+            { key: "Đọc (阅读)", max: 100, val: 70, group: "w" },
+            { key: "Viết (写作)", max: 100, val: 62, group: "w" },
+            { key: "Khẩu ngữ HSK 4 (口语)", max: 100, val: 66, group: "o" }
+          ]
+        },
+        flow: [
+          { skill: "listen", mins: 20, label: "NGHE (听力)", sub: "~20 phút • 32 câu / 2 Phần (Nghe 1 lần)" },
+          { skill: "read",   mins: 30, label: "ĐỌC (阅读)",  sub: "30 phút • 32 câu / 3 Phần" },
+          { skill: "write",  mins: 25, label: "VIẾT (写作)", sub: "25 phút • 6 câu (5 câu tranh + 1 đoạn ≥80 chữ)" },
+          { skill: "speak",  mins: 20, label: "NÓI HSK 4 (口语)", sub: "~20 phút (10' chuẩn bị) • 5 câu" }
+        ],
+        skills: [
+          {
+            type: "listen",
+            badge: "2 Phần • 32 Câu hỏi",
+            chips: ["⏱ ~20 phút", "☝️ Chỉ nghe 1 lần", "🔘 4 lựa chọn A/B/C/D"],
+            parts: [
+              { title: "Phần 1 (12 câu): Nghe hội thoại ngắn – Trắc nghiệm A/B/C/D", cn: "短对话选择", pill: "12 câu", isNew: true, desc: "Bỏ phần Đúng/Sai của bản 2.0; thí sinh nghe hội thoại 2 lượt lời ở bối cảnh công sở, xã hội và chọn 1 trong 4 đáp án." },
+              { title: "Phần 2 (20 câu): Nghe hội thoại dài & Đoạn độc thoại – Chọn A/B/C/D", cn: "长对话与短文理解", pill: "20 câu", isNew: false, desc: "Nghe đối thoại 4–6 lượt hoặc mẩu chuyện, bản tin, kiến thức thường thức (mỗi đoạn trả lời 2–3 câu hỏi suy luận & chi tiết)." }
+            ],
+            tips: [
+              ["Thay đổi quan trọng:", "Không còn 10 câu phán đoán Đúng/Sai đầu bài; toàn bộ 32 câu đều là trắc nghiệm 4 đáp án."],
+              ["Kỹ năng đọc trước:", "Tận dụng khoảng nghỉ giữa các câu để gạch chân từ khóa khác biệt giữa A, B, C, D."]
+            ]
+          },
+          {
+            type: "read",
+            badge: "3 Phần • 32 Câu hỏi",
+            chips: ["⏱ 30 phút", "🧩 Có Điền câu vào đoạn", "📚 Chủ đề xã hội – nghề nghiệp"],
+            parts: [
+              { title: "Phần 1 (10 câu): Chọn từ vựng điền vào câu / đoạn", cn: "选词填空", pill: "10 câu", isNew: false, desc: "Kiểm tra cách dùng chính xác động từ hai âm tiết, tính từ, phó từ ngữ khí (竟然, 究竟, 果然) và từ cận nghĩa." },
+              { title: "Phần 2 (10 câu): Sắp xếp câu & Điền câu hoàn thiện đoạn văn", cn: "句子排序 / 段落补全", pill: "10 câu", isNew: true, desc: "Sắp xếp trật tự các câu rời thành đoạn logic HOẶC chọn câu phù hợp điền vào vị trí trống trong đoạn văn hoàn chỉnh." },
+              { title: "Phần 3 (12 câu): Đọc hiểu đoạn văn – Trắc nghiệm A/B/C/D", cn: "阅读理解", pill: "12 câu", isNew: false, desc: "Đọc các đoạn văn nghị luận, văn hóa, kinh nghiệm sống (150–250 chữ) và trả lời 1–2 câu hỏi ý chính / hàm ý." }
+            ],
+            tips: [
+              ["Bí quyết Phần 2:", "Tìm câu mở đầu (không chứa đại từ thay thế lửng lơ) và cặp liên từ hô ứng (首先…其次, 不仅…还)."],
+              ["Áp lực tốc độ:", "32 câu trong 30 phút đòi hỏi tốc độ đọc lướt nhanh hơn HSK 4 bản cũ."]
+            ]
+          },
+          {
+            type: "write",
+            badge: "2 Phần • 6 Câu hỏi (Cải tiến lớn)",
+            chips: ["⏱ 25 phút", "✍️ 400 chữ viết tay", "📝 Thêm bài viết đoạn ≥80 chữ"],
+            parts: [
+              { title: "Phần 1 (Câu 65–69): Nhìn tranh + Từ chỉ định đặt câu hoàn chỉnh", cn: "看图用词造句", pill: "5 câu", isNew: false, desc: "Mỗi câu cho 1 bức tranh và 1 từ vựng bắt buộc; thí sinh viết 1 câu hoàn chỉnh vừa đúng ngữ pháp vừa sát nội dung tranh." },
+              { title: "Phần 2 (Câu 70): Viết đoạn văn ngắn theo yêu cầu (≥ 80 chữ)", cn: "短文写作", pill: "1 bài", isNew: true, desc: "Điểm mới nổi bật của HSK 4 bản 3.0: Viết một đoạn văn mạch lạc tối thiểu 80 chữ theo chủ đề/tình huống thực tế (kể trải nghiệm, viết tin nhắn/email ngắn hoặc nêu quan điểm)." }
+            ],
+            tips: [
+              ["Phân bổ 25 phút:", "Dành 10 phút cho 5 câu đặt câu theo tranh và 15 phút cho bài viết đoạn ≥80 chữ."],
+              ["Cấu trúc đoạn 80 chữ:", "Câu mở nêu ý chính → 2–3 câu giải thích/ví dụ cụ thể → 1 câu kết gọn gàng."]
+            ]
+          },
+          {
+            type: "speak",
+            badge: "3 Phần • 5 Câu hỏi (Bắt buộc)",
+            chips: ["⏱ ~20 phút (gồm 10' chuẩn bị)", "🖼️ Chuỗi 3 tranh liên hoàn", "🎙️ Thu âm máy tính"],
+            parts: [
+              { title: "Phần 1 (Câu 1–2): Nghe đoạn ngắn và thuật lại nội dung", cn: "听后复述", pill: "2 câu", isNew: true, desc: "Nghe 1 đoạn lời nói 3–5 câu rồi tóm lược/thuật lại mạch nội dung chính bằng lời của mình (~40 giây/câu)." },
+              { title: "Phần 2 (Câu 3): Kể chuyện theo chuỗi 3 bức tranh liên hoàn", cn: "三幅序列图看图说话", pill: "1 bài", isNew: true, desc: "Quan sát chuỗi 3 bức tranh có diễn biến trước – trong – sau, xây dựng thành câu chuyện mạch lạc trong ~2 phút." },
+              { title: "Phần 3 (Câu 4–5): Trả lời câu hỏi trình bày quan điểm", cn: "回答问题", pill: "2 câu", isNew: false, desc: "Phát biểu suy nghĩ cá nhân về 2 câu hỏi chủ đề công việc, thói quen xã hội hoặc giao tiếp (~2 phút/câu)." }
+            ],
+            tips: [
+              ["Điểm mới Khẩu ngữ HSK 4:", "Thay thế nhắc lại câu đơn bằng Thuật lại đoạn ngắn và Kể chuyện chuỗi 3 tranh liên hoàn."],
+              ["Thời gian chuẩn bị 10':", "Viết nhanh dàn ý từ khóa (Nhân vật – Mâu thuẫn – Kết quả) cho Phần 2 & Phần 3."]
+            ]
+          }
+        ],
+        samples: [
+          {
+            tag: "HSK 4 • Đọc Phần 1 (选词填空)",
+            cn: "本来以为这次面试会很紧张，（ ___ ）跟经理聊起来非常轻松。",
+            py: "Běnlái yǐwéi zhè cì miànshì huì hěn jǐnzhāng, ( ___ ) gēn jīnglǐ liáo qǐlái fēicháng qīngsōng.",
+            q: "Chọn phó từ phù hợp nhất thể hiện kết quả trái ngược dự đoán:",
+            opts: ["A. 果然 (guǒrán)", "B. 没想到 (méi xiǎngdào)", "C. 究竟 (jiūjìng)", "D. 顺便 (shùnbiàn)"],
+            ans: 1,
+            explain: "Vế đầu dùng 「本来以为…」(Vốn tưởng rằng rất căng thẳng), vế sau nói trò chuyện rất thoải mái → trái với dự tính nên dùng 「没想到」(không ngờ rằng). 「果然」chỉ dùng khi kết quả đúng như dự đoán."
+          }
+        ]
+      },
+
+      {
+        id: "hsk5",
+        tabLabel: "HSK 5",
+        stage: "Trung cấp 2",
+        stageClass: "st-inter",
+        cnTitle: "中等五级",
+        cefr: "~C1",
+        miniInfo: "72 câu + Nói 23'",
+        fullTitle: "HSK CẤP 5 (中等五级) — TRUNG CẤP NÂNG CAO & VIẾT 2 BÀI LUẬN THỰC CHIẾN",
+        summary: "Yêu cầu 3.600 từ vựng tích lũy. Đề thi được tối ưu từ 100 câu (bản 2.0) xuống còn 72 câu trong ~110 phút, loại bỏ hoàn toàn câu sắp xếp từ rời rạc để tập trung vào 2 bài Viết tạo lập văn bản thực thụ.",
+        vocab: 3600,
+        vocabOld: "2.500 từ ở 2.0 (+44%)",
+        charsRead: 1527,
+        charsWrite: 550,
+        grammar: 409,
+        totalQ: "72 câu + 5 câu Nói",
+        totalTime: "~110' + ~23' Nói",
+        oralPolicy: "Bắt buộc kèm HSK 5 口语",
+        timelineNote: "Bút thí (~110': Nghe 25' → Đọc 35' → Viết 40' + thủ tục) + Khẩu ngữ HSK 5 (~23' • 5 câu)",
+        scoring: {
+          mode: "bundled",
+          passWritten: 180,
+          maxWritten: 300,
+          passOral: 60,
+          maxOral: 100,
+          ruleText: "Thi gộp bắt buộc Bút thí HSK 5 (300đ, đạt ≥180đ) VÀ Khẩu ngữ HSK 5 (100đ, đạt ≥60đ). Phù hợp tiêu chuẩn du học Thạc sĩ & làm việc doanh nghiệp.",
+          sliders: [
+            { key: "Nghe (听力)", max: 100, val: 66, group: "w" },
+            { key: "Đọc (阅读)", max: 100, val: 72, group: "w" },
+            { key: "Viết (写作)", max: 100, val: 64, group: "w" },
+            { key: "Khẩu ngữ HSK 5 (口语)", max: 100, val: 65, group: "o" }
+          ]
+        },
+        flow: [
+          { skill: "listen", mins: 25, label: "NGHE (听力)", sub: "~25 phút • 35 câu / 2 Phần (19 + 16 câu)" },
+          { skill: "read",   mins: 35, label: "ĐỌC (阅读)",  sub: "35 phút • 35 câu / 3 Phần (10 + 10 + 15 câu)" },
+          { skill: "write",  mins: 40, label: "VIẾT (写作)", sub: "40 phút • 2 Bài luận (~100+ & ~200+ chữ)" },
+          { skill: "speak",  mins: 23, label: "NÓI HSK 5 (口语)", sub: "~23 phút (10' chuẩn bị) • 5 câu" }
+        ],
+        skills: [
+          {
+            type: "listen",
+            badge: "2 Phần • 35 Câu hỏi",
+            chips: ["⏱ ~25 phút", "☝️ Nghe 1 lần tốc độ tự nhiên", "🎙️ Hội thoại & Phỏng vấn"],
+            parts: [
+              { title: "Phần 1 (Câu 1–19): Nghe hội thoại ngắn & vừa – Chọn A/B/C/D", cn: "对话理解", pill: "19 câu", isNew: false, desc: "Đối thoại thương mại, học thuật, đời sống xã hội; kiểm tra suy luận hàm ý, thái độ châm biếm/đồng tình và thành ngữ thông dụng." },
+              { title: "Phần 2 (Câu 20–35): Nghe phỏng vấn, diễn văn & Đoạn văn dài", cn: "长对话/访谈/短文", pill: "16 câu", isNew: false, desc: "Nghe các cuộc trao đổi dài hoặc bài thuyết minh (3–4 câu hỏi/đoạn), đánh giá khả năng nắm cấu trúc thông tin." }
+            ],
+            tips: [
+              ["Tinh gọn hợp lý:", "Giảm từ 45 câu xuống 35 câu giúp giảm mệt mỏi nhưng từ vựng học thuật xuất hiện dày hơn."],
+              ["Kỹ thuật:", "Đáp án đúng ở Phần 2 thường đi theo đúng trình tự xuất hiện thông tin trong bài nghe."]
+            ]
+          },
+          {
+            type: "read",
+            badge: "3 Phần • 35 Câu hỏi",
+            chips: ["⏱ 35 phút", "📖 Văn bản 350–500 chữ", "🧠 Thành ngữ & Cận nghĩa"],
+            parts: [
+              { title: "Phần 1 (Câu 36–45): Đục lỗ đoạn văn (Cloze Test)", cn: "完形填空", pill: "10 câu", isNew: false, desc: "Điền thực từ, hư từ, thành ngữ (成语) và câu chuyển tiếp vào các ô trống trong đoạn văn hoàn chỉnh." },
+              { title: "Phần 2 (Câu 46–55): Chọn nhận định đồng nhất / Điền câu logic", cn: "选一致项 / 句子填空", pill: "10 câu", isNew: false, desc: "Đọc đoạn văn nghị luận/báo chí ngắn và chọn phương án khớp chính xác nhất với thông điệp hoặc mạch logic của đoạn." },
+              { title: "Phần 3 (Câu 56–70): Đọc hiểu chuyên sâu đa thể loại", cn: "多体裁长文阅读", pill: "15 câu", isNew: false, desc: "4–5 bài đọc dài về kinh tế số, tâm lý, văn hóa, khoa học (3–4 câu hỏi/bài: ý chính, chi tiết, suy luận và giải nghĩa từ)." }
+            ],
+            tips: [
+              ["Phân bổ 35 phút:", "Phần 1 (8') – Phần 2 (9') – Phần 3 (18')."],
+              ["Loại trừ nhiễu:", "Cẩn trọng với các phương án dùng từ tuyệt đối hóa (一定, 所有, 完全没有) nếu bài gốc không khẳng định."]
+            ]
+          },
+          {
+            type: "write",
+            badge: "2 Bài viết • 40 Phút",
+            chips: ["⏱ 40 phút", "✍️ 550 chữ viết tay", "📄 Tự sự tranh + Văn ứng dụng/Nghị luận"],
+            parts: [
+              { title: "Bài 1 (Câu 71): Viết truyện/tường thuật theo tranh & từ gợi ý (≥100 chữ)", cn: "看图/结合词语写短文", pill: "1 bài", isNew: true, desc: "Quan sát bộ tranh liên hoàn (thường 4 tranh) kết hợp từ khóa cho sẵn để viết bài tường thuật mạch lạc trên 100 Hán tự." },
+              { title: "Bài 2 (Câu 72): Viết văn bản ứng dụng hoặc Nghị luận chủ đề (≥200 chữ)", cn: "实用文 / 话题作文", pill: "1 bài", isNew: true, desc: "Viết email/thư đề xuất thực tế HOẶC bài luận ~200+ chữ bàn về một hiện tượng xã hội/lối sống với luận điểm và dẫn chứng rõ ràng." }
+            ],
+            tips: [
+              ["Thay đổi triệt để:", "Bỏ hẳn 8 câu sắp xếp từ của HSK 5 cũ; thời lượng viết vẫn giữ 40 phút trọn vẹn cho 2 bài văn."],
+              ["Điểm cộng lớn:", "Vận dụng tự nhiên 2–3 thành ngữ bốn chữ và liên từ văn viết (此外, 换句话说, 综上所述)."]
+            ]
+          },
+          {
+            type: "speak",
+            badge: "3 Phần • 5 Câu hỏi (Bắt buộc)",
+            chips: ["⏱ ~23 phút (gồm 10' chuẩn bị)", "🎙️ Thuật lại đoạn dài 1.5'", "💬 Lập luận sâu 2.5'"],
+            parts: [
+              { title: "Phần 1 (Câu 1–2): Nghe văn bản dài và thuật lại chi tiết", cn: "篇章听后复述", pill: "2 câu", isNew: true, desc: "Nghe đoạn kể chuyện hoặc thuyết minh hoàn chỉnh rồi thuật lại có đầu cuối, giữ đủ ý cốt lõi (~1.5 phút/câu)." },
+              { title: "Phần 2 (Câu 3): Kể chuyện & bình luận chuỗi 3 tranh liên hoàn", cn: "序列图看图说话", pill: "1 bài", isNew: true, desc: "Liên kết cốt truyện từ 3 bức tranh liên hoàn và rút ra nhận xét/thông điệp tình huống (~2 phút)." },
+              { title: "Phần 3 (Câu 4–5): Trả lời câu hỏi xã hội & triết lý sâu", cn: "深度话题回答", pill: "2 câu", isNew: false, desc: "Trình bày quan điểm có cấu trúc (Luận điểm → Lý lẽ → Ví dụ thực tế → Kết luận) cho 2 chủ đề xã hội (~2.5 phút/câu)." }
+            ],
+            tips: [
+              ["Kỹ thuật Note-taking:", "Khi nghe Phần 1, ghi nhanh Sơ đồ Nhân vật – Sự kiện – Nguyên nhân – Kết quả ra giấy nháp."],
+              ["Độ trôi chảy:", "Dùng từ nối chuyển đoạn rõ ràng (第一, 第二, 拿我自己的经历来说…)."]
+            ]
+          }
+        ],
+        samples: [
+          {
+            tag: "HSK 5 • Đọc Phần 1 (完形填空 - Thành ngữ & Từ cận nghĩa)",
+            cn: "面对突如其来的市场变化，这家传统企业没有坐以待毙，而是主动转型，最终（ ___ ）了危机。",
+            py: "Miànduì tūrúqílái de shìchǎng biànhuà, zhè jiā chuántǒng qǐyè méiyǒu zuòyǐdàibì, érshì zhǔdòng zhuǎnxíng, zuìzhōng ( ___ ) le wēijī.",
+            q: "Chọn động từ kết hợp chuẩn xác nhất (Collocation) với tân ngữ 「危机」(khủng hoảng):",
+            opts: ["A. 化解 (huàjiě)", "B. 取消 (qǔxiāo)", "C. 改善 (gǎishàn)", "D. 耽误 (dānwu)"],
+            ans: 0,
+            explain: "Cụm kết hợp cố định chuẩn văn viết thương mại: 「化解危机」(hóa giải khủng hoảng/nguy cơ). 「取消」= hủy bỏ lịch/kế hoạch; 「改善」= cải thiện điều kiện/mối quan hệ; 「耽误」= làm lỡ việc."
+          }
+        ]
+      },
+
+      {
+        id: "hsk6",
+        tabLabel: "HSK 6",
+        stage: "Trung cấp 3",
+        stageClass: "st-inter",
+        cnTitle: "中等六级",
+        cefr: "~C1+/C2",
+        miniInfo: "82 câu + Nói 23'",
+        fullTitle: "HSK CẤP 6 (中等六级) — ĐỈNH TRUNG CẤP & XÓA BỎ BÀI TÓM TẮT 1.000 CHỮ CŨ",
+        summary: "Đòi hỏi 5.400 từ vựng. Thay đổi được thí sinh mong chờ nhất ở HSK 6 bản 3.0: Xóa bỏ dạng tìm lỗi sai câu (找病句) và bài đọc nhớ tóm tắt truyện 1.000 chữ cũ, thay bằng Viết văn công vụ thực tiễn (≥150 chữ) + Nghị luận chủ đề (≥300 chữ).",
+        vocab: 5400,
+        vocabOld: "5.000 từ ở 2.0 (+8%)",
+        charsRead: 1940,
+        charsWrite: 700,
+        grammar: 459,
+        totalQ: "82 câu + 5 câu Nói",
+        totalTime: "~125' + ~23' Nói",
+        oralPolicy: "Bắt buộc kèm HSK 6 口语",
+        timelineNote: "Bút thí (~125': Nghe 30' → Đọc 40' → Viết 45' + thủ tục) + Khẩu ngữ HSK 6 (~23' • 5 câu)",
+        scoring: {
+          mode: "bundled",
+          passWritten: 180,
+          maxWritten: 300,
+          passOral: 60,
+          maxOral: 100,
+          ruleText: "Thi gộp bắt buộc Bút thí HSK 6 (300đ, đạt ≥180đ) VÀ Khẩu ngữ HSK 6 (100đ, đạt ≥60đ). Chứng nhận thành thạo tiếng Trung công sở & học thuật.",
+          sliders: [
+            { key: "Nghe (听力)", max: 100, val: 68, group: "w" },
+            { key: "Đọc (阅读)", max: 100, val: 70, group: "w" },
+            { key: "Viết (写作)", max: 100, val: 65, group: "w" },
+            { key: "Khẩu ngữ HSK 6 (口语)", max: 100, val: 64, group: "o" }
+          ]
+        },
+        flow: [
+          { skill: "listen", mins: 30, label: "NGHE (听力)", sub: "~30 phút • 40 câu / 3 Phần (8 + 20 + 12 câu)" },
+          { skill: "read",   mins: 40, label: "ĐỌC (阅读)",  sub: "~40 phút • 40 câu / 3 Phần (10 + 10 + 20 câu)" },
+          { skill: "write",  mins: 45, label: "VIẾT (写作) [ĐỔI MỚI]", sub: "45 phút • 2 Bài (Công vụ ≥150 + Luận ≥300 chữ)" },
+          { skill: "speak",  mins: 23, label: "NÓI HSK 6 (口语)", sub: "~23 phút • 5 câu (Chuỗi 4 tranh + Phản biện)" }
+        ],
+        skills: [
+          {
+            type: "listen",
+            badge: "3 Phần • 40 Câu hỏi",
+            chips: ["⏱ ~30 phút", "📻 Tốc độ bản ngữ", "🎙️ Phỏng vấn & Diễn thuyết"],
+            parts: [
+              { title: "Phần 1 (Câu 1–8): Nghe độc thoại ngắn – Chọn nhận định khớp ý", cn: "短篇独白理解", pill: "8 câu", isNew: false, desc: "Nghe bản tin văn hóa, xã hội, khoa học ngắn (không đọc câu hỏi trước, chỉ chọn phương án đồng nghĩa với bài nghe)." },
+              { title: "Phần 2 (Câu 9–28): Nghe phỏng vấn chuyên đề dài", cn: "专题采访理解", pill: "20 câu", isNew: false, desc: "Nghe các cuộc phỏng vấn chuyên sâu giữa MC và khách mời (4–5 câu hỏi/bài), phân tích quan điểm & dẫn chứng." },
+              { title: "Phần 3 (Câu 29–40): Nghe bài giảng / Diễn thuyết chuyên sâu", cn: "长篇讲座/演讲", pill: "12 câu", isNew: false, desc: "Nghe các bài bình luận học thuật, kinh tế, triết lý sống dài và trả lời nhóm câu hỏi tổng hợp." }
+            ],
+            tips: [
+              ["Tinh giản 10 câu so với 2.0:", "Phần 1 giảm từ 15 xuống 8 câu, tập trung trọng số vào Phỏng vấn chuyên đề (20 câu)."],
+              ["Chiến thuật:", "Đọc nhanh để gom nhóm chủ đề chung của 4–5 câu hỏi thuộc cùng một bài phỏng vấn."]
+            ]
+          },
+          {
+            type: "read",
+            badge: "3 Phần • 40 Câu hỏi (Bỏ 找病句)",
+            chips: ["⏱ ~40 phút", "🚫 Đã bỏ phần Tìm câu sai ngữ pháp", "📖 Bài đọc 500–800 chữ"],
+            parts: [
+              { title: "Phần 1 (Câu 41–50): Đục lỗ từ vựng & thành ngữ cao cấp", cn: "选词/完形填空", pill: "10 câu", isNew: false, desc: "Điền cụm 3–4 từ vựng trang trọng (书面语), thành ngữ bốn chữ và hư từ học thuật vào các chỗ trống trong bài văn." },
+              { title: "Phần 2 (Câu 51–60): Điền câu khôi phục đoạn văn dài", cn: "选句填空", pill: "10 câu", isNew: false, desc: "2 bài văn nghị luận/khoa học, mỗi bài khuyết 5 câu; chọn đúng câu từ danh sách dựa vào mạch lập luận & phép thế." },
+              { title: "Phần 3 (Câu 61–80): Đọc hiểu văn bản dài chuyên sâu", cn: "长篇深度阅读", pill: "20 câu", isNew: false, desc: "5 bài văn dài (kinh tế, phê bình xã hội, khoa học, văn học), mỗi bài 4 câu hỏi kiểm tra đọc nhanh & tư duy phản biện." }
+            ],
+            tips: [
+              ["Tin vui lớn cho thí sinh:", "10 câu Tìm lỗi ngữ pháp mẹo vặt (找病句) của HSK 6 cũ không còn trong cấu trúc đề mẫu 3.0."],
+              ["Tốc độ đọc:", "Cần đạt tốc độ đọc lướt ~220–250 chữ/phút để hoàn thành trọn vẹn 40 câu trong 40 phút."]
+            ]
+          },
+          {
+            type: "write",
+            badge: "2 Bài luận • 45 Phút (Cải tổ 100%)",
+            chips: ["⏱ 45 phút", "✍️ 700 chữ viết tay", "🏛️ Thực tiễn công sở + Nghị luận"],
+            parts: [
+              { title: "Bài 1 (Câu 81): Viết văn bản ứng dụng / công vụ (≥ 150 chữ)", cn: "实务文写作", pill: "1 bài", isNew: true, desc: "Viết thông báo chính thức, thư mời, đề xuất dự án, thư phản hồi khách hàng hoặc báo cáo ngắn đúng chuẩn thể thức hành chính – thương mại." },
+              { title: "Bài 2 (Câu 82): Viết bài luận nghị luận chủ đề (≥ 300 chữ)", cn: "主题议论文写作", pill: "1 bài", isNew: true, desc: "Bàn luận sâu sắc về một vấn đề xã hội, công nghệ, giáo dục hoặc triết lý; yêu cầu lập luận chặt chẽ, từ vựng văn viết chuẩn mực." }
+            ],
+            tips: [
+              ["Thay đổi cốt lõi:", "Thay vì học vẹt kỹ năng nhớ cốt truyện 1.000 chữ (缩写) như 2.0, thí sinh cần nắm vững format Thư tín/Thông báo và Nghị luận."],
+              ["Phân bổ 45 phút:", "15 phút cho Bài 1 (≥150 chữ) và 30 phút cho Bài 2 (≥300 chữ)."]
+            ]
+          },
+          {
+            type: "speak",
+            badge: "3 Phần • 5 Câu hỏi (Bắt buộc)",
+            chips: ["⏱ ~23 phút", "🖼️ Chuỗi 4 tranh liên hoàn", "⚖️ Biện luận trừu tượng"],
+            parts: [
+              { title: "Phần 1 (Câu 1–2): Nghe tư liệu phức tạp và thuật lại mạch lạc", cn: "高阶听后复述", pill: "2 câu", isNew: true, desc: "Nghe đoạn văn giàu thông tin học thuật/xã hội và thuật lại trôi chảy, chuẩn xác logic (~1.5 phút/câu)." },
+              { title: "Phần 2 (Câu 3): Tường thuật & phân tích chuỗi 4 tranh liên hoàn", cn: "四幅序列图看图说话", pill: "1 bài", isNew: true, desc: "Nâng độ khó lên 4 bức tranh liên hoàn: vừa kể diễn biến mượt mà vừa phân tích nguyên nhân/ý nghĩa xã hội (~2 phút)." },
+              { title: "Phần 3 (Câu 4–5): Biện luận chủ đề trừu tượng & đa chiều", cn: "深度辩证问答", pill: "2 câu", isNew: false, desc: "Phân tích hai mặt của một vấn đề vĩ mô (AI, toàn cầu hóa, bảo tồn văn hóa, đạo đức nghề nghiệp) trong ~2.5 phút/câu." }
+            ],
+            tips: [
+              ["Khác biệt với HSK 5 口语:", "Phần 2 dùng 4 tranh phức tạp hơn và Phần 3 đòi hỏi lập luận biện chứng 2 chiều."],
+              ["Ngôn ngữ nói trang trọng:", "Sử dụng linh hoạt cấu trúc nhượng bộ – phản biện (不可否认…, 然而从长远来看…)."]
+            ]
+          }
+        ],
+        samples: [
+          {
+            tag: "HSK 6 • Viết Bài 1 (实务文写作 - Văn phong công vụ)",
+            cn: "Tình huống: Viết email trang trọng mời Giáo sư Vương tham dự Hội thảo Ngôn ngữ học Quốc tế.",
+            py: "Shíwùwén xiězuò — Chức năng giao tiếp hành chính trang trọng",
+            q: "Câu kết thư nào dưới đây đúng chuẩn văn phong trang trọng (书面语) cho HSK 6 Bài 1?",
+            opts: [
+              "A. 快来参加吧，我们等你哦！",
+              "B. 诚挚期待您的拨冗出席，顺颂时祺！",
+              "C. 你有空的话就回个电话给我哈。",
+              "D. 说好了不见不散，拜拜！"
+            ],
+            ans: 1,
+            explain: "「诚挚期待您的拨冗出席，顺颂时祺！」(Chân thành mong đợi sự hiện diện quý báu của Ngài, kính chúc sức khỏe & bình an!) là chuẩn mực thư mời học thuật/hành chính. Các đáp án A, C, D là khẩu ngữ thân mật."
+          }
+        ]
+      },
+
+      {
+        id: "hsk79",
+        tabLabel: "HSK 7–9",
+        stage: "Cao cấp",
+        stageClass: "st-adv",
+        cnTitle: "高等七—九级",
+        cefr: "C2+ / Chuyên gia",
+        miniInfo: "98 câu • ~210' (5 Kỹ năng)",
+        fullTitle: "HSK CẤP 7–9 (高等七—九级) — “NHẤT QUYỂN TAM CẤP” & 5 KỸ NĂNG TOÀN DIỆN",
+        summary: "Đỉnh cao nhất của hệ thống HSK 3.0 dành cho nghiên cứu sinh Thạc sĩ/Tiến sĩ, giảng viên Hán ngữ, nhà ngoại giao & biên phiên dịch chuyên nghiệp. Thi chung 1 đề duy nhất trên máy tính (~210 phút, 98 câu), phân định Cấp 7, 8 hoặc 9.",
+        vocab: 11092,
+        vocabOld: "Mới hoàn toàn ở HSK 3.0",
+        charsRead: 3000,
+        charsWrite: 1200,
+        grammar: 572,
+        totalQ: "98 câu (5 Kỹ năng)",
+        totalTime: "~210 phút (3h 30m)",
+        oralPolicy: "Tích hợp Dịch + Nói trong đề",
+        timelineNote: "100% Thi máy tính: Nghe (30') → Đọc (60') → Viết (55') → Dịch thuật (41') → Nói (24') • Xếp cấp IRT 7 / 8 / 9",
+        scoring: {
+          mode: "irt79",
+          ruleText: "HSK 7–9 chấm điểm thành phần 0–100 cho từng kỹ năng trong 5 kỹ năng và đánh giá theo mô hình IRT để xếp 1 trong 4 kết quả: Chưa đạt cấp 7, Đạt HSK 7, Đạt HSK 8 hoặc Đạt HSK 9.",
+          sliders: [
+            { key: "01. Nghe (听力)", max: 100, val: 76 },
+            { key: "02. Đọc (阅读)", max: 100, val: 80 },
+            { key: "03. Viết (写作)", max: 100, val: 74 },
+            { key: "04. Dịch thuật (翻译)", max: 100, val: 75 },
+            { key: "05. Nói (口语)", max: 100, val: 78 }
+          ]
+        },
+        flow: [
+          { skill: "listen", mins: 30, label: "01. NGHE (听力)", sub: "~30 phút • 40 câu (Câu 1–40)" },
+          { skill: "read",   mins: 60, label: "02. ĐỌC (阅读)",  sub: "60 phút • 47 câu (Câu 41–87)" },
+          { skill: "write",  mins: 55, label: "03. VIẾT (写作)", sub: "55 phút • 2 bài (200 chữ + 600 chữ)" },
+          { skill: "trans",  mins: 41, label: "04. DỊCH (翻译)", sub: "~41 phút • 4 bài (2 Biên dịch + 2 Thị dịch)" },
+          { skill: "speak",  mins: 24, label: "05. NÓI (口语)",  sub: "~24 phút • 5 câu (Ứng dụng & Phản biện)" }
+        ],
+        skills: [
+          {
+            type: "listen",
+            badge: "3 Phần • 40 Câu (Câu 1–40)",
+            chips: ["⏱ ~30 phút", "📡 Thời sự, Đàm phán & Hội nghị", "☝️ Nghe 1 lần"],
+            parts: [
+              { title: "Phần 1: Bản tin thời sự & Phát biểu hội nghị – Đúng/Sai chuyên sâu", cn: "新闻/发言判断", pill: "Thời sự", isNew: true, desc: "Nghe các bản tin kinh tế, ngoại giao, khoa học công nghệ thực tế và thẩm định tính chính xác của mệnh đề." },
+              { title: "Phần 2: Đàm phán thương mại, Tranh luận bàn tròn & Phỏng vấn", cn: "商务谈判/辩论/访谈", pill: "Đối thoại đa người", isNew: true, desc: "Nghe thảo luận nhiều bên có lập trường khác nhau, xác định quan điểm từng nhân vật và điểm đồng thuận/bất đồng." },
+              { title: "Phần 3: Bài giảng đại học, Diễn thuyết học thuật & Phim tài liệu", cn: "学术讲座/纪录片", pill: "Học thuật", isNew: true, desc: "Nghe các đoạn thuyết trình học thuật chuyên sâu dài và trả lời chuỗi câu hỏi trắc nghiệm 4 phương án A/B/C/D." }
+            ],
+            tips: [
+              ["Độ khó:", "Bao gồm cả thuật ngữ chuyên ngành, điển cố văn hóa và tốc độ nói thực tế trên truyền hình."],
+              ["Chiến thuật:", "Ghi chú nhanh cấu trúc lập luận của từng người nói trong các cuộc tranh luận bàn tròn."]
+            ]
+          },
+          {
+            type: "read",
+            badge: "3 Phần • 47 Câu (Câu 41–87)",
+            chips: ["⏱ 60 phút", "📑 Tài liệu học thuật & Báo cáo", "✍️ Có câu hỏi tự luận ngắn"],
+            parts: [
+              { title: "Phần 1: Đọc hiểu tài liệu học thuật, Báo cáo khảo sát & Văn hóa", cn: "学术文献与报告阅读", pill: "Trắc nghiệm A–D", isNew: true, desc: "Đọc các bài nghiên cứu, chính sách kinh tế – xã hội, lịch sử văn hóa Trung Hoa (kèm biểu đồ/bảng biểu) và chọn đáp án đúng." },
+              { title: "Phần 2: Khôi phục cấu trúc & Sắp xếp đoạn văn chuyên sâu", cn: "篇章结构衔接", pill: "Logic văn bản", isNew: true, desc: "Ghép nối/điền đoạn để hoàn chỉnh cấu trúc lập luận của văn bản khoa học hoặc phê bình dài." },
+              { title: "Phần 3: Đọc tổng hợp – Điền khuyết & Trả lời câu hỏi ngắn", cn: "综合阅读简答/填空", pill: "Tự luận ngắn", isNew: true, desc: "Kết hợp câu hỏi khách quan với câu hỏi chủ quan yêu cầu thí sinh tự gõ câu trả lời ngắn / tóm lược ý chính từ tài liệu đọc." }
+            ],
+            tips: [
+              ["Điểm khác biệt với HSK 1–6:", "Lần đầu tiên phần Đọc có câu hỏi chủ quan tự gõ câu trả lời ngắn (简答题)."],
+              ["Kiến thức nền:", "Cần nắm vững kiến thức tổng quan Trung Quốc (中国概况) và văn ngôn thông dụng trong thành ngữ."]
+            ]
+          },
+          {
+            type: "write",
+            badge: "2 Bài luận lớn • 55 Phút (Câu 88–89)",
+            chips: ["⏱ 55 phút", "📊 Phân tích biểu đồ ~200 chữ", "📜 Tiểu luận học thuật ~600 chữ"],
+            parts: [
+              { title: "Bài 1 (Câu 88): Mô tả & Phân tích biểu đồ / Tư liệu số liệu (~200 chữ)", cn: "图表/材料分析写作", pill: "~200 chữ", isNew: true, desc: "Đọc 1–2 biểu đồ thống kê (cột, đường, tròn) hoặc bảng dữ liệu, tóm tắt xu hướng nổi bật và phân tích nguyên nhân khách quan." },
+              { title: "Bài 2 (Câu 89): Tiểu luận học thuật / Nghị luận tư biện (~600 chữ)", cn: "学术/思辨话题论文", pill: "~600 chữ", isNew: true, desc: "Viết bài luận dài khoảng 600 Hán tự bàn luận chuyên sâu, đa chiều về một luận đề học thuật, văn hóa hoặc triết học xã hội." }
+            ],
+            tips: [
+              ["Phân bổ 55 phút:", "15–18 phút cho Bài 1 (200 chữ) và 37–40 phút cho Bài 2 (600 chữ)."],
+              ["Yêu cầu Cấp 9:", "Văn phong học thuật chặt chẽ, trích dẫn dẫn chứng thuyết phục, lập luận có chiều sâu phản biện."]
+            ]
+          },
+          {
+            type: "trans",
+            badge: "4 Bài dịch • ~41 Phút (Câu 90–93)",
+            chips: ["⏱ ~41 phút", "🇻🇳 Có chọn đề nguồn Tiếng Việt", "⌨️ Biên dịch + 🎙️ Thị dịch"],
+            parts: [
+              { title: "Phần 1 (Câu 90–91): Biên dịch viết Ngoại ngữ → Tiếng Trung (~35 phút)", cn: "笔译（外译中）", pill: "2 bài gõ máy", isNew: true, desc: "Đọc 2 đoạn văn bản bằng ngoại ngữ đã chọn khi đăng ký (Tiếng Việt, Anh, Nhật, Hàn hoặc Thái) và gõ bản dịch tiếng Trung chuẩn xác." },
+              { title: "Phần 2 (Câu 92–93): Phiên dịch nhìn bản thảo / Thị dịch (~6 phút)", cn: "口译 / 视译（外译中）", pill: "2 bài ghi âm", isNew: true, desc: "Mỗi bài hiển thị 1 đoạn văn bản ngoại ngữ: thí sinh có đúng 1 phút đọc chuẩn bị và 2 phút ghi âm dịch nói trực tiếp sang tiếng Trung." }
+            ],
+            tips: [
+              ["Lợi thế cho thí sinh Việt Nam:", "Được phép đăng ký ngôn ngữ nguồn là Tiếng Việt (越南语) để dịch trực tiếp Việt → Trung!"],
+              ["Tiêu chí chấm:", "Độ trung thực (Tín - 信), trôi chảy chuẩn ngữ pháp Hán ngữ (Đạt - 达) và chuẩn phong cách thể loại (Nhã - 雅)."]
+            ]
+          },
+          {
+            type: "speak",
+            spanFull: true,
+            badge: "3 Phần • 5 Câu hỏi • ~24 Phút (Câu 94–98)",
+            chips: ["⏱ ~24 phút", "🎙️ Phát biểu chuyên môn & Phản biện", "💻 Ghi âm tự động trên máy"],
+            parts: [
+              { title: "Phần 1 (Câu 94): Phát biểu ứng dụng theo tư liệu / tình huống", cn: "材料/情境口头表达", pill: "1 câu", isNew: true, desc: "Đọc tư liệu (thông cáo, biểu đồ, bối cảnh hội nghị) và thực hiện bài phát biểu miệng đúng vai giao tiếp (chào mừng, báo cáo tóm tắt, giải trình)." },
+              { title: "Phần 2 (Câu 95–97): Nghe tư liệu dài – Trả lời liên hoàn 3 câu hỏi", cn: "听材料连续回答", pill: "3 câu", isNew: true, desc: "Nghe 1 đoạn tư liệu chuyên sâu (chỉ phát 1 lần) kèm 3 câu hỏi kế tiếp nhau; kết hợp thông tin nghe được để phân tích miệng." },
+              { title: "Phần 3 (Câu 98): Diễn thuyết & Phản biện học thuật sâu", cn: "深度学术陈述与辩论", pill: "1 câu", isNew: true, desc: "Nghe 1 chủ đề gây tranh luận và trình bày bài diễn thuyết phản biện hoàn chỉnh ở đẳng cấp chuyên gia / học giả." }
+            ],
+            tips: [
+              ["Bản lĩnh phòng máy:", "Hệ thống tự động đếm ngược thời gian chuẩn bị và thời gian thu âm cho từng câu một."],
+              ["Phân hóa Cấp 7 – 8 – 9:", "Cấp 9 đòi hỏi khả năng ứng biến lập luận mạch lạc, phát âm tự nhiên và dùng thuật ngữ chính xác."]
+            ]
+          }
+        ],
+        samples: [
+          {
+            tag: "HSK 7–9 • Dịch thuật Phần 1 (笔译 • Việt → Trung)",
+            cn: "Đề nguồn Tiếng Việt: “Phát triển kinh tế xanh không chỉ là xu thế tất yếu mà còn là động lực đổi mới sáng tạo bền vững của mỗi quốc gia.”",
+            py: "Chuyển dịch sang văn phong chính luận tiếng Trung (政论书面语):",
+            q: "Bản dịch tiếng Trung nào đạt chuẩn HSK 8–9 cao nhất về thuật ngữ và cấu trúc?",
+            opts: [
+              "A. 发展绿色的钱不只是肯定要做的事，也是每个国家一直创新的力气。",
+              "B. 发展绿色经济不仅是必然趋势，更是各国可持续创新的重要动力。",
+              "C. 绿色经济的发展不但很需要，而且让每个国家有新的力量。",
+              "D. 做绿色经济既是必须的路，又是国家久久创新的原因。"
+            ],
+            ans: 1,
+            explain: "Phương án B sử dụng chính xác hệ thuật ngữ chuẩn: 「绿色经济」(kinh tế xanh), 「必然趋势」(xu thế tất yếu), 「可持续创新」(đổi mới sáng tạo bền vững) và cặp liên từ nâng tầm 「不仅是…更是…」."
+          }
+        ]
+      }
+    ];
+
+    const QUESTION_TAXONOMY = [
+      { skill: "listen", isNew: false, name: "Nghe phán đoán tranh Đúng/Sai", cn: "听词句判断对错", levels: ["HSK 1", "HSK 2"], desc: "Đối chiếu từ/câu nghe được với hình minh họa ở giai đoạn nhập môn." },
+      { skill: "listen", isNew: false, name: "Nghe câu/hội thoại ghép tranh", cn: "听句子/对话选图片", levels: ["HSK 1", "HSK 2", "HSK 3"], desc: "Nhận diện tình huống trực quan qua bức tranh hành động, địa điểm, nhân vật." },
+      { skill: "listen", isNew: false, name: "Nghe hội thoại ngắn & dài chọn đáp án", cn: "对话理解选择", levels: ["HSK 1", "HSK 2", "HSK 3", "HSK 4", "HSK 5"], desc: "Từ 3 lựa chọn (HSK 1–3) nâng lên 4 lựa chọn A–D và chỉ nghe 1 lần (từ HSK 4)." },
+      { skill: "listen", isNew: true,  name: "Nghe phỏng vấn, diễn thuyết & đàm phán", cn: "访谈/讲座/商务辩论", levels: ["HSK 5", "HSK 6", "HSK 7–9"], desc: "Tư liệu thực tế tốc độ bản ngữ: phỏng vấn chuyên đề, bài giảng đại học, bàn tròn." },
+
+      { skill: "read",   isNew: false, name: "Đọc ghép tranh & Ghép cặp câu", cn: "图文匹配 / 句子衔接", levels: ["HSK 1", "HSK 2", "HSK 3"], desc: "Kiểm tra đọc hiểu câu đơn và liên kết lượt lời giao tiếp cơ bản." },
+      { skill: "read",   isNew: false, name: "Điền từ / Đục lỗ ngữ cảnh (Cloze)", cn: "选词填空 / 完形填空", levels: ["HSK 1", "HSK 2", "HSK 3", "HSK 4", "HSK 5", "HSK 6"], desc: "Xuyên suốt 6 cấp: từ điền lượng từ đơn giản đến phân biệt thành ngữ & từ cận nghĩa." },
+      { skill: "read",   isNew: true,  name: "Sắp xếp câu & Điền câu hoàn thiện đoạn", cn: "句子排序 / 选句补全", levels: ["HSK 4", "HSK 5", "HSK 6", "HSK 7–9"], desc: "Mở rộng mạnh ở HSK 3.0 (xuất hiện ngay từ HSK 4) để đánh giá tư duy mạch lạc văn bản." },
+      { skill: "read",   isNew: false, name: "Đọc hiểu văn bản đa thể loại (A–D)", cn: "多体裁篇章阅读", levels: ["HSK 2", "HSK 3", "HSK 4", "HSK 5", "HSK 6", "HSK 7–9"], desc: "Tăng độ dài từ 40 chữ (HSK 2) lên tài liệu học thuật & báo cáo nghiên cứu (HSK 7–9)." },
+      { skill: "read",   isNew: true,  name: "Đọc tổng hợp – Trả lời câu hỏi ngắn", cn: "综合阅读简答题", levels: ["HSK 7–9"], desc: "Dạng câu hỏi chủ quan mới ở bậc Cao cấp: tự gõ câu trả lời/tóm lược dựa trên bài đọc." },
+
+      { skill: "write",  isNew: true,  name: "Viết Hán tự theo Pinyin & Cấu tạo chữ", cn: "看拼音写汉字 / 部件", levels: ["HSK 2", "HSK 3"], desc: "Đưa xuống ngay từ HSK 2 để kiểm tra chuẩn chữ viết tay (100 chữ ở cấp 2, 250 chữ ở cấp 3)." },
+      { skill: "write",  isNew: false, name: "Sắp xếp từ thành câu hoàn chỉnh", cn: "连词成句", levels: ["HSK 2", "HSK 3"], desc: "Tập trung ở Sơ cấp 2–3 (lược bỏ khỏi HSK 4 & HSK 5 để nhường chỗ cho viết đoạn/bài)." },
+      { skill: "write",  isNew: false, name: "Nhìn tranh + Từ gợi ý viết câu/truyện", cn: "看图用词造句/写短文", levels: ["HSK 4", "HSK 5"], desc: "Đặt 5 câu đơn theo tranh (HSK 4) và viết bài tường thuật ≥100 chữ theo bộ tranh (HSK 5)." },
+      { skill: "write",  isNew: true,  name: "Viết đoạn văn & Văn bản công vụ ứng dụng", cn: "短文 / 实务文写作", levels: ["HSK 4", "HSK 5", "HSK 6"], desc: "Đoạn ≥80 chữ (HSK 4), thư/email thực tế (HSK 5) và công văn/đề xuất ≥150 chữ (HSK 6)." },
+      { skill: "write",  isNew: true,  name: "Phân tích biểu đồ & Luận học thuật", cn: "图表分析 / 议论文", levels: ["HSK 5", "HSK 6", "HSK 7–9"], desc: "Luận ≥200–300 chữ (HSK 5–6) và Phân tích biểu đồ 200 chữ + Tiểu luận 600 chữ (HSK 7–9)." },
+
+      { skill: "speak",  isNew: true,  name: "Nghe nhắc lại câu & Nghe thuật lại đoạn", cn: "听后重复 / 听后复述", levels: ["HSK 3", "HSK 4", "HSK 5", "HSK 6"], desc: "HSK 3 nhắc lại 8 câu đơn; HSK 4–6 nghe đoạn văn dài và thuật lại bằng lời của mình." },
+      { skill: "speak",  isNew: true,  name: "Mô tả tranh đơn & Chuỗi 3–4 tranh liên hoàn", cn: "单图 / 序列图看图说话", levels: ["HSK 3", "HSK 4", "HSK 5", "HSK 6"], desc: "1 tranh đơn (HSK 3), chuỗi 3 tranh liên hoàn (HSK 4–5) và chuỗi 4 tranh liên hoàn (HSK 6)." },
+      { skill: "speak",  isNew: false, name: "Trả lời câu hỏi & Biện luận chủ đề", cn: "回答问题 / 辩证陈述", levels: ["HSK 3", "HSK 4", "HSK 5", "HSK 6"], desc: "Từ giao tiếp cá nhân (HSK 3) đến lập luận biện chứng xã hội 2.5 phút/câu (HSK 5–6)." },
+      { skill: "speak",  isNew: true,  name: "Phát biểu tư liệu & Phản biện học thuật", cn: "材料表达 / 学术辩论", levels: ["HSK 7–9"], desc: "Trình bày miệng theo tài liệu, trả lời liên hoàn 3 câu sau khi nghe và diễn thuyết học thuật." },
+
+      { skill: "trans",  isNew: true,  name: "Biên dịch viết Ngoại ngữ → Tiếng Trung", cn: "笔译（外译中 • 2题）", levels: ["HSK 7–9"], desc: "Dịch viết 2 văn bản từ Tiếng Việt/Anh/Nhật/Hàn/Thái sang tiếng Trung chuẩn mực (~35 phút)." },
+      { skill: "trans",  isNew: true,  name: "Phiên dịch nhìn bản thảo (Thị dịch)", cn: "口译/视译（外译中 • 2题）", levels: ["HSK 7–9"], desc: "Đọc bản thảo ngoại ngữ trong 1 phút và ghi âm dịch nói trực tiếp sang tiếng Trung trong 2 phút." }
+    ];
+
+    let activeLevelIndex = 2; // Mặc định mở HSK 3 (cấp bản lề tiêu biểu bắt đầu gộp Khẩu ngữ)
+    let activeSampleIndex = 0;
+
+    function renderLevelTabs() {
+      const container = document.getElementById("levelTabs");
+      container.innerHTML = HSK_DATA.map((lvl, idx) => `
+        <button type="button" class="lvl-btn ${idx === activeLevelIndex ? "active" : ""}" onclick="selectLevel(${idx})">
+          <span class="lvl-stage-pill ${lvl.stageClass}">${lvl.stage}</span>
+          <div class="lvl-name">
+            <span>${lvl.tabLabel}</span>
+            <span class="lvl-cefr">${lvl.cefr}</span>
+          </div>
+          <div class="lvl-meta-mini">${lvl.miniInfo}</div>
+        </button>
+      `).join("");
+    }
+
+    function renderOverviewAndTimeline(lvl) {
+      document.getElementById("loTitle").innerHTML = `
+        <span>${lvl.fullTitle}</span>
+        <span class="lo-cn-badge">${lvl.cnTitle} • CEFR ${lvl.cefr}</span>
+      `;
+      document.getElementById("loDesc").textContent = lvl.summary;
+
+      document.getElementById("loMetrics").innerHTML = `
+        <div class="metric-pill">
+          <div class="mp-label">Từ vựng tích lũy</div>
+          <div class="mp-val">${lvl.vocab.toLocaleString("vi-VN")} từ</div>
+          <div class="mp-delta">${lvl.vocabOld}</div>
+        </div>
+        <div class="metric-pill">
+          <div class="mp-label">Hán tự Đọc / Viết</div>
+          <div class="mp-val">${lvl.charsRead.toLocaleString("vi-VN")} / ${lvl.charsWrite.toLocaleString("vi-VN")}</div>
+          <div class="mp-delta">${lvl.charsWrite > 0 ? "Tách chuẩn 认读 & 书写" : "Chưa bắt buộc viết tay"}</div>
+        </div>
+        <div class="metric-pill">
+          <div class="mp-label">Điểm ngữ pháp</div>
+          <div class="mp-val">${lvl.grammar} chủ điểm</div>
+          <div class="mp-delta">Theo khung chuẩn 3.0</div>
+        </div>
+        <div class="metric-pill">
+          <div class="mp-label">Tổng số câu hỏi</div>
+          <div class="mp-val">${lvl.totalQ}</div>
+          <div class="mp-delta">${lvl.oralPolicy}</div>
+        </div>
+        <div class="metric-pill">
+          <div class="mp-label">Tổng thời lượng</div>
+          <div class="mp-val">${lvl.totalTime}</div>
+          <div class="mp-delta">Gồm điền thông tin</div>
+        </div>
+      `;
+
+      document.getElementById("timelineNote").textContent = lvl.timelineNote;
+      const totalMins = lvl.flow.reduce((acc, s) => acc + s.mins, 0);
+
+      document.getElementById("propBar").innerHTML = lvl.flow.map(seg => {
+        const meta = SKILL_META[seg.skill];
+        const pct = ((seg.mins / totalMins) * 100).toFixed(1);
+        return `<div class="pb-seg" style="width:${pct}%; background:${meta.color};" title="${seg.label}: ~${seg.mins} phút (${pct}%)"></div>`;
+      }).join("");
+
+      document.getElementById("flowSteps").innerHTML = lvl.flow.map((seg, i) => {
+        const meta = SKILL_META[seg.skill];
+        return `
+          <div class="flow-item" onclick="scrollToSkill('${seg.skill}')">
+            <div class="flow-num" style="background:${meta.color};">0${i + 1}</div>
+            <div class="flow-info">
+              <strong>${seg.label}</strong>
+              <span>${seg.sub}</span>
+            </div>
+          </div>
+        `;
+      }).join("");
+    }
+
+    function renderSkillCards(lvl) {
+      const grid = document.getElementById("skillsGrid");
+      grid.innerHTML = lvl.skills.map((sk, idx) => {
+        const meta = SKILL_META[sk.type];
+        const spanClass = (sk.spanFull || (lvl.skills.length % 2 === 1 && idx === lvl.skills.length - 1)) ? "span-full" : "";
+        return `
+          <article class="skill-card ${spanClass}" id="skill-card-${sk.type}">
+            <div class="skill-head ${meta.headClass}">
+              <div class="sh-top">
+                <div class="sh-title-wrap">
+                  <div class="sh-icon ${meta.iconClass}">0${idx + 1}</div>
+                  <h2 class="sh-title">${meta.name}</h2>
+                </div>
+                <span class="sh-badge">${sk.badge}</span>
+              </div>
+              <div class="sh-meta">
+                ${sk.chips.map(c => `<span class="meta-chip">${c}</span>`).join("")}
+              </div>
+            </div>
+            <div class="skill-body">
+              <div>
+                <div class="sec-label">
+                  <span>Cấu trúc từng phần & Các dạng câu hỏi đặc trưng</span>
+                  <span>${sk.parts.length} Phần</span>
+                </div>
+                <div class="q-list">
+                  ${sk.parts.map(p => `
+                    <div class="q-row">
+                      <div class="q-main">
+                        <strong>${p.title}</strong>
+                        <span class="q-cn-term">${p.cn}</span>
+                        ${p.isNew ? `<span class="q-new-flag">Mới 3.0</span>` : ""}
+                        <p>${p.desc}</p>
+                      </div>
+                      <span class="q-pill">${p.pill}</span>
+                    </div>
+                  `).join("")}
+                </div>
+              </div>
+              <div class="crit-footer">
+                ${sk.tips.map(t => `<div class="crit-item"><strong>${t[0]}</strong> ${t[1]}</div>`).join("")}
+              </div>
+            </div>
+          </article>
+        `;
+      }).join("");
+    }
+
+    function renderSampleQuiz(lvl) {
+      document.getElementById("quizHeaderTitle").textContent = `🧪 Câu hỏi mẫu tương tác — ${lvl.tabLabel} (Bản 3.0)`;
+      const tabsEl = document.getElementById("quizSampleTabs");
+      if (lvl.samples.length > 1) {
+        tabsEl.innerHTML = lvl.samples.map((_, i) => `
+          <button type="button" class="filter-chip ${i === activeSampleIndex ? "active" : ""}" onclick="selectSample(${i})">Mẫu #${i + 1}</button>
+        `).join("");
+      } else {
+        tabsEl.innerHTML = `<span class="q-pill">Đề mẫu chuẩn CTI</span>`;
+      }
+
+      const sample = lvl.samples[activeSampleIndex] || lvl.samples[0];
+      document.getElementById("quizTypeTag").textContent = sample.tag;
+      document.getElementById("quizCn").textContent = sample.cn;
+      document.getElementById("quizPy").textContent = sample.py;
+      document.getElementById("quizQuestion").textContent = sample.q;
+
+      const fb = document.getElementById("quizFeedback");
+      fb.className = "quiz-feedback";
+      fb.innerHTML = "";
+
+      document.getElementById("quizOptions").innerHTML = sample.opts.map((opt, idx) => `
+        <button type="button" class="quiz-opt" id="qopt-${idx}" onclick="checkQuizAnswer(${idx})">${opt}</button>
+      `).join("");
+    }
+
+    function checkQuizAnswer(chosenIdx) {
+      const lvl = HSK_DATA[activeLevelIndex];
+      const sample = lvl.samples[activeSampleIndex] || lvl.samples[0];
+      sample.opts.forEach((_, idx) => {
+        const btn = document.getElementById(`qopt-${idx}`);
+        btn.classList.remove("correct", "wrong");
+        if (idx === sample.ans) btn.classList.add("correct");
+        else if (idx === chosenIdx) btn.classList.add("wrong");
+      });
+      const fb = document.getElementById("quizFeedback");
+      if (chosenIdx === sample.ans) {
+        fb.className = "quiz-feedback show qf-ok";
+        fb.innerHTML = `<strong>✅ Chính xác!</strong> ${sample.explain}`;
+      } else {
+        fb.className = "quiz-feedback show qf-err";
+        fb.innerHTML = `<strong>❌ Chưa đúng.</strong> Đáp án chuẩn là <strong>${sample.opts[sample.ans]}</strong>. ${sample.explain}`;
+      }
+    }
+
+    function renderScoreSimulator(lvl) {
+      const sc = lvl.scoring;
+      document.getElementById("simTitle").textContent = `🧮 Mô phỏng Điểm Thi — ${lvl.tabLabel}`;
+      document.getElementById("simRuleDesc").textContent = sc.ruleText;
+
+      if (sc.mode === "standard") {
+        document.getElementById("simScaleBadge").textContent = `Đạt ≥ ${sc.passTotal}/${sc.maxTotal} điểm`;
+      } else if (sc.mode === "bundled") {
+        document.getElementById("simScaleBadge").textContent = `Viết ≥180/300 & Nói ≥60/100`;
+      } else {
+        document.getElementById("simScaleBadge").textContent = `5 Kỹ năng (0–100đ) • IRT 7–8–9`;
+      }
+
+      document.getElementById("simSliders").innerHTML = sc.sliders.map((sl, i) => `
+        <div class="sim-row">
+          <div class="sim-row-top">
+            <span>${sl.key}</span>
+            <span id="sim-val-${i}">${sl.val} / ${sl.max} điểm</span>
+          </div>
+          <input type="range" min="0" max="${sl.max}" value="${sl.val}" oninput="updateSimCalc(${i}, this.value)" />
+        </div>
+      `).join("");
+
+      recalculateSimulator();
+    }
+
+    function updateSimCalc(idx, val) {
+      const lvl = HSK_DATA[activeLevelIndex];
+      lvl.scoring.sliders[idx].val = Number(val);
+      document.getElementById(`sim-val-${idx}`).textContent = `${val} / ${lvl.scoring.sliders[idx].max} điểm`;
+      recalculateSimulator();
+    }
+
+    function recalculateSimulator() {
+      const sc = HSK_DATA[activeLevelIndex].scoring;
+      const readout = document.getElementById("simTotalReadout");
+      const badge = document.getElementById("simStatusBadge");
+
+      if (sc.mode === "standard") {
+        const sum = sc.sliders.reduce((a, b) => a + b.val, 0);
+        readout.textContent = `${sum} / ${sc.maxTotal} điểm`;
+        const ok = sum >= sc.passTotal;
+        badge.className = `sim-status-pill ${ok ? "st-pass" : "st-fail"}`;
+        badge.textContent = ok ? `✓ ĐẠT CHUẨN ${HSK_DATA[activeLevelIndex].tabLabel}` : `✕ CHƯA ĐẠT (Thiếu ${sc.passTotal - sum}đ)`;
+      } else if (sc.mode === "bundled") {
+        const wSum = sc.sliders.filter(s => s.group === "w").reduce((a, b) => a + b.val, 0);
+        const oSum = sc.sliders.filter(s => s.group === "o").reduce((a, b) => a + b.val, 0);
+        readout.textContent = `Bút thí: ${wSum}/300 • Nói: ${oSum}/100`;
+        const wOk = wSum >= sc.passWritten;
+        const oOk = oSum >= sc.passOral;
+        if (wOk && oOk) {
+          badge.className = "sim-status-pill st-pass";
+          badge.textContent = `✓ ĐẠT CẢ BÚT THÍ & KHẨU NGỮ`;
+        } else {
+          badge.className = "sim-status-pill st-fail";
+          badge.textContent = !wOk && !oOk ? "✕ Trượt cả Bút thí & Nói" : (!wOk ? "✕ Chưa đạt Bút thí (<180)" : "✕ Chưa đạt Khẩu ngữ (<60)");
+        }
+      } else {
+        const avg = sc.sliders.reduce((a, b) => a + b.val, 0) / sc.sliders.length;
+        const minSkill = Math.min(...sc.sliders.map(s => s.val));
+        readout.textContent = `Trung bình 5 kỹ năng: ${avg.toFixed(1)} / 100`;
+        if (avg >= 82 && minSkill >= 65) {
+          badge.className = "sim-status-pill st-pass";
+          badge.textContent = "🏆 XẾP CẤP ƯỚC TÍNH: HSK 9 (Cao nhất)";
+        } else if (avg >= 70 && minSkill >= 58) {
+          badge.className = "sim-status-pill st-pass";
+          badge.textContent = "🎖️ XẾP CẤP ƯỚC TÍNH: HSK 8";
+        } else if (avg >= 60 && minSkill >= 50) {
+          badge.className = "sim-status-pill st-pass";
+          badge.textContent = "✓ XẾP CẤP ƯỚC TÍNH: HSK 7";
+        } else {
+          badge.className = "sim-status-pill st-fail";
+          badge.textContent = "✕ Chưa đạt ngưỡng HSK 7";
+        }
+      }
+    }
+
+    function renderMasterTable() {
+      const rows = [
+        { idx: 0, name: "HSK 1 (Sơ cấp 1)", vocab: 300, old: "150", rw: "246 / 0 chữ", gr: "70", written: "40 câu • ~40' (Nghe 20, Đọc 20)", oral: "Không bắt buộc", score: "200đ (Đạt ≥120)" },
+        { idx: 1, name: "HSK 2 (Sơ cấp 2)", vocab: 500, old: "300", rw: "371 / 100 chữ", gr: "148", written: "60 câu • ~60' (Nghe 25, Đọc 25, Viết 10)", oral: "Không bắt buộc", score: "300đ (Đạt ≥180)" },
+        { idx: 2, name: "HSK 3 (Sơ cấp 3)", vocab: 1000, old: "600", rw: "655 / 250 chữ", gr: "244", written: "70 câu • ~83' (Nghe 30, Đọc 30, Viết 10)", oral: "Bắt buộc HSK 3 Nói (~15' • 15 câu)", score: "300đ (≥180) + Nói 100đ (≥60)" },
+        { idx: 3, name: "HSK 4 (Trung cấp 1)", vocab: 2000, old: "1.200", rw: "1.096 / 400 chữ", gr: "339", written: "70 câu • ~85' (Nghe 32, Đọc 32, Viết 6)", oral: "Bắt buộc HSK 4 Nói (~20' • 5 câu)", score: "300đ (≥180) + Nói 100đ (≥60)" },
+        { idx: 4, name: "HSK 5 (Trung cấp 2)", vocab: 3600, old: "2.500", rw: "1.527 / 550 chữ", gr: "409", written: "72 câu • ~110' (Nghe 35, Đọc 35, Viết 2)", oral: "Bắt buộc HSK 5 Nói (~23' • 5 câu)", score: "300đ (≥180) + Nói 100đ (≥60)" },
+        { idx: 5, name: "HSK 6 (Trung cấp 3)", vocab: 5400, old: "5.000", rw: "1.940 / 700 chữ", gr: "459", written: "82 câu • ~125' (Nghe 40, Đọc 40, Viết 2)", oral: "Bắt buộc HSK 6 Nói (~23' • 5 câu)", score: "300đ (≥180) + Nói 100đ (≥60)" },
+        { idx: 6, name: "HSK 7–9 (Cao cấp)", vocab: 11092, old: "—", rw: "3.000 / 1.200 chữ", gr: "572", written: "89 câu Đọc-Nghe-Viết (Nghe 40, Đọc 47, Viết 2)", oral: "Tích hợp Dịch (4 bài • 41') + Nói (5 câu • 24')", score: "5×100đ • Xét IRT Cấp 7 / 8 / 9" }
+      ];
+
+      document.getElementById("masterTableBody").innerHTML = rows.map(r => {
+        const pct = Math.max(5, Math.round((r.vocab / 11092) * 100));
+        return `
+          <tr class="${r.idx === activeLevelIndex ? "row-selected" : ""}" onclick="selectLevel(${r.idx}); document.getElementById('levelOverviewSection').scrollIntoView({behavior:'smooth'});">
+            <td><strong style="color:var(--text-main);">${r.name}</strong></td>
+            <td>
+              <div class="vocab-bar-wrap">
+                <strong style="min-width:56px; color:var(--text-main);">${r.vocab.toLocaleString("vi-VN")}</strong>
+                <div class="vocab-bar-bg"><div class="vocab-bar-fill" style="width:${pct}%;"></div></div>
+                <span style="font-size:11px; color:var(--text-muted);">(2.0: ${r.old})</span>
+              </div>
+            </td>
+            <td>${r.rw}</td>
+            <td>${r.gr}</td>
+            <td>${r.written}</td>
+            <td>${r.oral}</td>
+            <td><strong>${r.score}</strong></td>
+          </tr>
+        `;
+      }).join("");
+    }
+
+    function renderTaxonomy(filterKey = "all") {
+      const items = QUESTION_TAXONOMY.filter(item => {
+        if (filterKey === "all") return true;
+        if (filterKey === "new3") return item.isNew;
+        return item.skill === filterKey;
+      });
+
+      const levelMap = { "HSK 1": 0, "HSK 2": 1, "HSK 3": 2, "HSK 4": 3, "HSK 5": 4, "HSK 6": 5, "HSK 7–9": 6 };
+
+      document.getElementById("qtypeCatalog").innerHTML = items.map(it => {
+        const meta = SKILL_META[it.skill];
+        return `
+          <div class="qt-card">
+            <div class="qt-card-top">
+              <span class="qt-skill-dot" style="background:${meta.pillClass}; color:${meta.textCol}; border:1px solid ${meta.color}40;">${meta.name}</span>
+              ${it.isNew ? `<span class="q-new-flag">Mới / Cải tổ 3.0</span>` : `<span style="font-size:11px; color:var(--text-muted);">${it.cn}</span>`}
+            </div>
+            <strong style="font-size:13.2px; color:var(--text-main);">${it.name} ${it.isNew ? `<span style="font-weight:600; font-size:11.5px; color:var(--text-muted);">(${it.cn})</span>` : ""}</strong>
+            <p style="font-size:12px; color:var(--text-secondary);">${it.desc}</p>
+            <div class="qt-levels">
+              ${it.levels.map(lv => `<span class="qt-lvl-chip" onclick="jumpToLevelFromChip('${lv}')">${lv}</span>`).join("")}
+            </div>
+          </div>
+        `;
+      }).join("");
+
+      window.jumpToLevelFromChip = function(lvName) {
+        const idx = levelMap[lvName];
+        if (idx !== undefined) {
+          selectLevel(idx);
+          document.getElementById("levelOverviewSection").scrollIntoView({ behavior: "smooth" });
+        }
+      };
+    }
+
+    function selectLevel(idx) {
+      activeLevelIndex = idx;
+      activeSampleIndex = 0;
+      const lvl = HSK_DATA[idx];
+      renderLevelTabs();
+      renderOverviewAndTimeline(lvl);
+      renderSkillCards(lvl);
+      renderSampleQuiz(lvl);
+      renderScoreSimulator(lvl);
+      renderMasterTable();
+    }
+
+    function selectSample(sIdx) {
+      activeSampleIndex = sIdx;
+      renderSampleQuiz(HSK_DATA[activeLevelIndex]);
+    }
+
+    function scrollToSkill(skillKey) {
+      const el = document.getElementById(`skill-card-${skillKey}`);
+      if (el) el.scrollIntoView({ behavior: "smooth", block: "center" });
+    }
+
+    // Matrix vs Taxonomy View Switch
+    document.getElementById("viewMatrixBtn").addEventListener("click", function() {
+      this.classList.add("active");
+      document.getElementById("viewTaxonomyBtn").classList.remove("active");
+      document.getElementById("matrixTableView").style.display = "block";
+      document.getElementById("taxonomyView").style.display = "none";
+    });
+    document.getElementById("viewTaxonomyBtn").addEventListener("click", function() {
+      this.classList.add("active");
+      document.getElementById("viewMatrixBtn").classList.remove("active");
+      document.getElementById("matrixTableView").style.display = "none";
+      document.getElementById("taxonomyView").style.display = "block";
+    });
+
+    // Taxonomy Skill Filter Chips
+    document.querySelectorAll("#skillFilterBar .filter-chip").forEach(btn => {
+      btn.addEventListener("click", function() {
+        document.querySelectorAll("#skillFilterBar .filter-chip").forEach(b => b.classList.remove("active"));
+        this.classList.add("active");
+        renderTaxonomy(this.getAttribute("data-sfilter"));
+      });
+    });
+
+    // Dark / Light Theme Switcher
+    document.getElementById("themeToggleBtn").addEventListener("click", function() {
+      const html = document.documentElement;
+      const next = html.getAttribute("data-theme") === "dark" ? "light" : "dark";
+      html.setAttribute("data-theme", next);
+      this.textContent = next === "dark" ? "☀️ Giao diện Sáng" : "🌙 Giao diện Tối";
+    });
+
+    // Keyboard Left / Right Navigation across HSK 1 -> HSK 7-9
+    document.addEventListener("keydown", function(e) {
+      if (["INPUT", "TEXTAREA"].includes(document.activeElement.tagName)) return;
+      if (e.key === "ArrowRight") {
+        selectLevel((activeLevelIndex + 1) % HSK_DATA.length);
+      } else if (e.key === "ArrowLeft") {
+        selectLevel((activeLevelIndex - 1 + HSK_DATA.length) % HSK_DATA.length);
+      }
+    });
+
+    // Initial Render
+    selectLevel(activeLevelIndex);
+    renderTaxonomy("all");
+  </script>
+</body>
+</html>
